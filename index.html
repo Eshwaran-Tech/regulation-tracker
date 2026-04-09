@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cayman Islands Regulatory Library | AML Inner Circle</title>
+    <meta name="description"
+        content="Complete searchable directory of Cayman Islands AML acts, regulations, and legislation from CIMA — curated by AML Inner Circle.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Geologica:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        /* ===== RESET & TOKENS ===== */
+        :root {
+            --bg-root: #0e0e0e;
+            --bg-primary: #141414;
+            --bg-card: #1a1a1a;
+            --bg-card-hover: #222222;
+            --bg-surface: #1e1e1e;
+            --bg-input: #111111;
+            --bg-panel: #131313;
+            --border: rgba(192, 192, 192, 0.08);
+            --border-hover: rgba(192, 192, 192, 0.20);
+            --border-active: rgba(192, 192, 192, 0.40);
+            --text-primary: #ffffff;
+            --text-secondary: #8fa3c4;
+            --text-muted: #5a6f8a;
+            --text-dim: #3d5272;
+            --silver: #C0C0C0;
+            --silver-light: #d4d4d4;
+            --silver-dim: rgba(192, 192, 192, 0.12);
+            --silver-glow: rgba(192, 192, 192, 0.06);
+            --green: #4ade80;
+            --green-dim: rgba(74, 222, 128, 0.10);
+            --gold: #C0C0C0;
+            --gold-dim: rgba(192, 192, 192, 0.10);
+            --blue: #60a5fa;
+            --blue-dim: rgba(96, 165, 250, 0.10);
+            --rose: #fb7185;
+            --rose-dim: rgba(251, 113, 133, 0.10);
+            --teal: #2dd4bf;
+            --teal-dim: rgba(45, 212, 191, 0.10);
+            --gradient-hero: linear-gradient(160deg, #080808 0%, #0e0e0e 40%, #141414 100%);
+            --gradient-silver: linear-gradient(135deg, #C0C0C0, #a0a0a0);
+            --radius: 12px;
+            --radius-sm: 8px;
+            --radius-xs: 6px;
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+            --shadow-md: 0 4px 24px rgba(0, 0, 0, 0.35);
+            --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.45);
+            --shadow-glow: 0 0 30px rgba(192, 192, 192, 0.05);
+            --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Geologica', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-root);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 15% 0%, rgba(192, 192, 192, 0.02) 0%, transparent 55%),
+                radial-gradient(ellipse at 85% 100%, rgba(192, 192, 192, 0.01) 0%, transparent 55%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .hero h1,
+        .section-title,
+        .topic-name,
+        .logo-label {
+            font-family: 'Special Elite', Georgia, serif;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(14, 14, 14, 0.94);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+            padding: 0 24px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-img {
+            height: 38px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .logo-label {
+            font-size: 17px;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            color: var(--text-primary);
+        }
+
+        .logo-label span {
+            color: var(--silver);
+        }
+
+        .header-tag {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            background: var(--silver-dim);
+            border: 1px solid rgba(192, 192, 192, 0.15);
+            border-radius: 18px;
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--silver);
+            font-family: 'Geologica', sans-serif;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            position: relative;
+            background: var(--gradient-hero);
+            padding: 64px 24px 48px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--silver), transparent);
+            opacity: 0.3;
+        }
+
+        .hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 18px;
+            background: var(--silver-dim);
+            border: 1px solid rgba(192, 192, 192, 0.15);
+            border-radius: 24px;
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--silver);
+            margin-bottom: 22px;
+            font-family: 'Geologica', sans-serif;
+            animation: fadeUp 0.5s ease;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 4.5vw, 46px);
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            animation: fadeUp 0.5s ease 0.08s both;
+        }
+
+        .silver-text {
+            color: var(--silver);
+        }
+
+        .hero-sub {
+            max-width: 620px;
+            margin: 0 auto 28px;
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            animation: fadeUp 0.5s ease 0.16s both;
+            font-family: 'Geologica', sans-serif;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 32px;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeUp 0.5s ease 0.24s both;
+        }
+
+        .stat .stat-val {
+            font-size: 28px;
+            font-weight: 400;
+            color: var(--silver);
+            font-family: 'Special Elite', serif;
+        }
+
+        .stat .stat-lbl {
+            font-size: 11px;
+            font-weight: 500;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-top: 2px;
+            font-family: 'Geologica', sans-serif;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== TOPIC CARDS ===== */
+        .topics-section {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 36px 24px 0;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 400;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+            gap: 10px;
+        }
+
+        .topic-card {
+            padding: 16px 18px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .topic-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gradient-silver);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .topic-card:hover,
+        .topic-card.active {
+            border-color: var(--border-hover);
+            background: var(--bg-card-hover);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .topic-card.active::before {
+            opacity: 1;
+        }
+
+        .topic-icon {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .topic-name {
+            font-size: 13px;
+            font-weight: 400;
+            color: var(--text-primary);
+            line-height: 1.3;
+            margin-bottom: 4px;
+        }
+
+        .topic-count {
+            font-size: 11px;
+            color: var(--text-muted);
+            font-weight: 400;
+            font-family: 'Geologica', sans-serif;
+        }
+
+        /* ===== TOOLBAR ===== */
+        .toolbar {
+            position: sticky;
+            top: 64px;
+            z-index: 90;
+            background: rgba(14, 14, 14, 0.95);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+            padding: 14px 24px;
+            margin-top: 28px;
+        }
+
+        .toolbar-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .search-wrap {
+            flex: 1;
+            min-width: 240px;
+            position: relative;
+        }
+
+        .search-wrap::before {
+            content: '🔍';
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 14px;
+            z-index: 1;
+        }
+
+        .search-wrap input {
+            width: 100%;
+            padding: 10px 14px 10px 40px;
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            color: var(--text-primary);
+            font-size: 13px;
+            font-family: 'Geologica', sans-serif;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        .search-wrap input:focus {
+            border-color: var(--silver);
+            box-shadow: 0 0 0 3px var(--silver-glow);
+        }
+
+        .search-wrap input::placeholder {
+            color: var(--text-dim);
+        }
+
+        .filter-group {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filter-select {
+            padding: 9px 30px 9px 12px;
+            background: var(--bg-input);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            color: var(--text-secondary);
+            font-size: 12px;
+            font-family: 'Geologica', sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            outline: none;
+            appearance: none;
+            -webkit-appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235a6f8a' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            transition: var(--transition);
+        }
+
+        .filter-select:focus {
+            border-color: var(--silver);
+        }
+
+        .result-count {
+            font-size: 12px;
+            color: var(--text-muted);
+            font-weight: 400;
+            white-space: nowrap;
+            margin-left: auto;
+            font-family: 'Geologica', sans-serif;
+        }
+
+        .result-count strong {
+            color: var(--silver);
+        }
+
+        .clear-btn {
+            padding: 8px 14px;
+            background: var(--rose-dim);
+            border: 1px solid rgba(251, 113, 133, 0.15);
+            border-radius: var(--radius-sm);
+            color: var(--rose);
+            font-size: 11px;
+            font-weight: 600;
+            font-family: 'Geologica', sans-serif;
+            cursor: pointer;
+            transition: var(--transition);
+            display: none;
+        }
+
+        .clear-btn.visible {
+            display: block;
+        }
+
+        .clear-btn:hover {
+            background: rgba(251, 113, 133, 0.18);
+        }
+
+        /* ===== REGULATIONS LIST ===== */
+        .content-section {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 28px 24px 80px;
+        }
+
+        .regs-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .reg-card {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px 20px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            transition: var(--transition);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reg-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: var(--gradient-silver);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .reg-card:hover {
+            border-color: var(--border-hover);
+            background: var(--bg-card-hover);
+            box-shadow: var(--shadow-glow);
+            transform: translateX(3px);
+        }
+
+        .reg-card:hover::before {
+            opacity: 1;
+        }
+
+        .reg-icon-wrap {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: var(--radius-sm);
+            font-size: 17px;
+            flex-shrink: 0;
+        }
+
+        .reg-body {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .reg-top {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 4px;
+        }
+
+        .reg-title {
+            font-size: 14px;
+            font-weight: 400;
+            color: var(--text-primary);
+            line-height: 1.4;
+            font-family: 'Special Elite', serif;
+        }
+
+        .reg-summary {
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            font-family: 'Geologica', sans-serif;
+        }
+
+        .reg-tags {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            font-family: 'Geologica', sans-serif;
+        }
+
+        .tag-act {
+            background: var(--green-dim);
+            color: var(--green);
+            border: 1px solid rgba(74, 222, 128, 0.15);
+        }
+
+        .tag-regulation {
+            background: var(--blue-dim);
+            color: var(--blue);
+            border: 1px solid rgba(96, 165, 250, 0.15);
+        }
+
+        .tag-order {
+            background: var(--gold-dim);
+            color: var(--gold);
+            border: 1px solid rgba(192, 192, 192, 0.15);
+        }
+
+        .tag-rules {
+            background: var(--rose-dim);
+            color: var(--rose);
+            border: 1px solid rgba(251, 113, 133, 0.15);
+        }
+
+        .tag-bill {
+            background: var(--teal-dim);
+            color: var(--teal);
+            border: 1px solid rgba(45, 212, 191, 0.15);
+        }
+
+        .tag-topic {
+            background: rgba(143, 163, 196, 0.06);
+            color: var(--text-secondary);
+            border: 1px solid rgba(143, 163, 196, 0.10);
+        }
+
+        .reg-action {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 7px 14px;
+            background: var(--silver-dim);
+            border: 1px solid rgba(192, 192, 192, 0.12);
+            border-radius: 18px;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--silver);
+            white-space: nowrap;
+            transition: var(--transition);
+            flex-shrink: 0;
+            font-family: 'Geologica', sans-serif;
+        }
+
+        .reg-card:hover .reg-action {
+            background: var(--silver);
+            border-color: var(--silver);
+            color: var(--bg-root);
+        }
+
+        /* ===== NO RESULTS ===== */
+        .no-results {
+            text-align: center;
+            padding: 48px 24px;
+            display: none;
+        }
+
+        .no-results.visible {
+            display: block;
+        }
+
+        .no-results-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .no-results h3 {
+            font-size: 18px;
+            margin-bottom: 6px;
+        }
+
+        .no-results p {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-family: 'Geologica', sans-serif;
+        }
+
+        /* ===== BRIEF PANEL (Slide-in) ===== */
+        .panel-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.65);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            z-index: 200;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        .panel-overlay.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .brief-panel {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: min(680px, 92vw);
+            height: 100vh;
+            background: var(--bg-panel);
+            border-left: 1px solid var(--border);
+            z-index: 210;
+            transform: translateX(100%);
+            transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -8px 0 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .brief-panel.open {
+            transform: translateX(0);
+        }
+
+        .panel-header {
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            flex-shrink: 0;
+            background: rgba(14, 14, 14, 0.6);
+        }
+
+        .panel-header-body {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .panel-title {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 1.3;
+            margin-bottom: 6px;
+            font-family: 'Special Elite', serif;
+            color: var(--text-primary);
+        }
+
+        .panel-meta {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .panel-close {
+            width: 36px;
+            height: 36px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xs);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+
+        .panel-close:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--border-hover);
+            color: var(--text-primary);
+        }
+
+        .panel-content {
+            flex: 1;
+            overflow-y: auto;
+            padding: 24px;
+        }
+
+        .panel-content::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        .panel-content::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .panel-content::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 3px;
+        }
+
+        /* Brief content styles — professional compliance format */
+        .brief-meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 20px;
+        }
+
+        .brief-meta-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xs);
+            font-size: 12px;
+            color: var(--text-secondary);
+            font-family: 'Geologica', sans-serif;
+        }
+
+        .brief-meta-item strong {
+            color: var(--silver);
+            font-weight: 600;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .brief-summary-block {
+            margin-bottom: 20px;
+            padding: 16px 20px;
+            background: var(--bg-card);
+            border-left: 3px solid var(--silver);
+            border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+        }
+
+        .brief-summary-block p {
+            font-family: 'Geologica', sans-serif;
+            font-size: 14px;
+            color: #ffffff;
+            line-height: 1.75;
+            margin: 0;
+        }
+
+        .brief-scope {
+            font-family: 'Geologica', sans-serif;
+            font-size: 13px;
+            color: #ffffff;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .brief-section-label {
+            font-family: 'Special Elite', serif;
+            font-size: 13px;
+            font-weight: 400;
+            color: var(--silver);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 10px;
+        }
+
+        .brief-themes-section {
+            margin-bottom: 20px;
+        }
+
+        .brief-themes-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .brief-theme {
+            display: inline-block;
+            padding: 5px 12px;
+            background: rgba(192, 192, 192, 0.06);
+            border: 1px solid rgba(192, 192, 192, 0.12);
+            border-radius: 16px;
+            font-family: 'Geologica', sans-serif;
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .brief-history-section {
+            margin-bottom: 16px;
+        }
+
+        .brief-history-text {
+            font-family: 'Geologica', sans-serif;
+            font-size: 13px;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        .panel-footer {
+            padding: 16px 24px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            gap: 10px;
+            flex-shrink: 0;
+            background: rgba(14, 14, 14, 0.6);
+        }
+
+        .panel-btn {
+            padding: 10px 20px;
+            border-radius: var(--radius-sm);
+            font-size: 13px;
+            font-weight: 600;
+            font-family: 'Geologica', sans-serif;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+            border: none;
+        }
+
+        .panel-btn-primary {
+            background: var(--silver);
+            color: var(--bg-root);
+        }
+
+        .panel-btn-primary:hover {
+            background: var(--silver-light);
+            box-shadow: 0 4px 14px rgba(192, 192, 192, 0.25);
+        }
+
+        .panel-btn-secondary {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+        }
+
+        .panel-btn-secondary:hover {
+            background: var(--bg-card-hover);
+            color: var(--text-primary);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--bg-primary);
+            border-top: 1px solid var(--border);
+            padding: 36px 24px;
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.8;
+            font-family: 'Geologica', sans-serif;
+        }
+
+        .footer .footer-brand {
+            font-family: 'Special Elite', serif;
+            font-size: 16px;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .footer a {
+            color: var(--silver);
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .footer .disclaimer {
+            max-width: 600px;
+            margin: 14px auto 0;
+            font-size: 10px;
+            color: var(--text-dim);
+            line-height: 1.6;
+        }
+
+        /* ===== BACK TO TOP ===== */
+        .btt {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 42px;
+            height: 42px;
+            background: var(--silver);
+            border: none;
+            border-radius: 50%;
+            color: var(--bg-root);
+            font-size: 17px;
+            cursor: pointer;
+            box-shadow: 0 3px 14px rgba(192, 192, 192, 0.25);
+            transition: var(--transition);
+            opacity: 0;
+            transform: translateY(16px);
+            z-index: 80;
+            font-weight: 700;
+        }
+
+        .btt.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .btt:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(192, 192, 192, 0.35);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .header-tag {
+                display: none;
+            }
+
+            .hero {
+                padding: 40px 16px 32px;
+            }
+
+            .hero-stats {
+                gap: 18px;
+            }
+
+            .topics-grid {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+                gap: 8px;
+            }
+
+            .toolbar-inner {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .search-wrap {
+                min-width: 100%;
+            }
+
+            .filter-group {
+                width: 100%;
+            }
+
+            .filter-select {
+                flex: 1;
+            }
+
+            .content-section {
+                padding: 20px 16px 60px;
+            }
+
+            .reg-card {
+                flex-wrap: wrap;
+                padding: 12px 14px;
+            }
+
+            .reg-action {
+                width: 100%;
+                justify-content: center;
+                margin-top: 6px;
+            }
+
+            .reg-tags {
+                display: none;
+            }
+
+            .brief-panel {
+                width: 100vw;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <img src="logo.png" alt="AML Inner Circle" class="logo-img">
+            </div>
+            <div class="header-tag">🇰🇾 Cayman Islands</div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-pill">📋 CIMA Regulatory Library</div>
+        <h1>Cayman Islands<br><span class="silver-text">Acts & Regulations</span></h1>
+        <p class="hero-sub">
+            Searchable directory of all Cayman Islands financial legislation published by the Monetary Authority (CIMA).
+            Categorized by topic with detailed briefs for compliance professionals.
+        </p>
+        <div class="hero-stats">
+            <div class="stat">
+                <div class="stat-val" id="statTotal">0</div>
+                <div class="stat-lbl">Documents</div>
+            </div>
+            <div class="stat">
+                <div class="stat-val" id="statCats">0</div>
+                <div class="stat-lbl">Topics</div>
+            </div>
+            <div class="stat">
+                <div class="stat-val">CIMA</div>
+                <div class="stat-lbl">Source</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOPIC CARDS -->
+    <section class="topics-section">
+        <div class="section-title">Browse by Topic</div>
+        <div class="topics-grid" id="topicsGrid"></div>
+    </section>
+
+    <!-- TOOLBAR -->
+    <div class="toolbar">
+        <div class="toolbar-inner">
+            <div class="search-wrap">
+                <input type="text" id="searchInput" placeholder="Search regulations, acts, topics... (press /)"
+                    autocomplete="off">
+            </div>
+            <div class="filter-group">
+                <select class="filter-select" id="filterType">
+                    <option value="">All Types</option>
+                    <option value="Act">Acts</option>
+                    <option value="Regulation">Regulations</option>
+                    <option value="Order">Orders</option>
+                    <option value="Rules">Rules</option>
+                    <option value="Bill">Bills</option>
+                </select>
+                <select class="filter-select" id="filterEntity">
+                    <option value="">All Entities</option>
+                </select>
+                <select class="filter-select" id="filterObligation">
+                    <option value="">All Obligations</option>
+                </select>
+                <button class="clear-btn" id="clearBtn">✕ Clear Filters</button>
+            </div>
+            <div class="result-count">
+                <strong id="visibleCount">0</strong> of <strong id="totalCount">0</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTENT -->
+    <main class="content-section">
+        <div class="regs-list" id="regsList"></div>
+        <div class="no-results" id="noResults">
+            <div class="no-results-icon">🔍</div>
+            <h3>No regulations found</h3>
+            <p>Try adjusting your search or filters.</p>
+        </div>
+    </main>
+
+    <!-- BRIEF PANEL OVERLAY -->
+    <div class="panel-overlay" id="panelOverlay"></div>
+
+    <!-- BRIEF PANEL -->
+    <aside class="brief-panel" id="briefPanel">
+        <div class="panel-header">
+            <div class="panel-header-body">
+                <div class="panel-title" id="panelTitle"></div>
+                <div class="panel-meta" id="panelMeta"></div>
+            </div>
+            <button class="panel-close" id="panelClose">✕</button>
+        </div>
+        <div class="panel-content" id="panelContent"></div>
+        <div class="panel-footer" id="panelFooter"></div>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-brand">AML Inner Circle</div>
+        <p>
+            Cayman Islands Regulatory Library<br>
+            Source: <a href="https://www.cima.ky/acts-and-regulations" target="_blank" rel="noopener">Cayman Islands
+                Monetary Authority (CIMA)</a>
+        </p>
+        <div class="disclaimer">
+            Copies of various laws and regulations are provided for informational purposes only.
+            Official copies can be obtained from the Cayman Islands Legislative Department.
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="btt" id="btt" title="Back to top">↑</button>
+
+    <script>
+        /* ===== LOAD DATA ===== */
+        let DATA = null;
+        let regs = [];
+        let cats = {};
+
+        async function loadData() {
+            try {
+                const resp = await fetch('regulations.json');
+                DATA = await resp.json();
+                regs = DATA.regulations;
+                cats = DATA.metadata.categories;
+                initPage();
+            } catch (e) {
+                console.error('Failed to load regulations.json:', e);
+                document.getElementById('regsList').innerHTML =
+                    '<p style="text-align:center;color:var(--text-muted);padding:40px">Error loading data. Please ensure regulations.json exists.</p>';
+            }
+        }
+
+        function initPage() {
+            /* Stats */
+            document.getElementById('statTotal').textContent = DATA.metadata.total_documents;
+            const activeCats = Object.values(cats).filter(c => c.count > 0);
+            document.getElementById('statCats').textContent = activeCats.length;
+            document.getElementById('totalCount').textContent = regs.length;
+            document.getElementById('visibleCount').textContent = regs.length;
+
+            /* Populate entity & obligation filters */
+            const allEntities = new Set();
+            const allObligations = new Set();
+            regs.forEach(r => {
+                r.regulated_entities.forEach(e => allEntities.add(e));
+                r.obligation_type.forEach(o => allObligations.add(o));
+            });
+            const filterEntity = document.getElementById('filterEntity');
+            [...allEntities].sort().forEach(e => {
+                filterEntity.innerHTML += `<option value="${e}">${e}</option>`;
+            });
+            const filterObligation = document.getElementById('filterObligation');
+            [...allObligations].sort().forEach(o => {
+                filterObligation.innerHTML += `<option value="${o}">${o}</option>`;
+            });
+
+            /* Topic cards */
+            buildTopicCards();
+
+            /* Initial render */
+            renderRegs(regs);
+        }
+
+        /* ===== TOPIC CARDS ===== */
+        const topicsGrid = document.getElementById('topicsGrid');
+        let activeCategory = '';
+
+        function buildTopicCards() {
+            // "All" card
+            const allCard = document.createElement('div');
+            allCard.className = 'topic-card active';
+            allCard.dataset.cat = '';
+            allCard.innerHTML = `
+                <div class="topic-icon">📚</div>
+                <div class="topic-name">All Regulations</div>
+                <div class="topic-count">${regs.length} documents</div>
+            `;
+            allCard.addEventListener('click', () => selectCategory(''));
+            topicsGrid.appendChild(allCard);
+
+            Object.entries(cats).forEach(([id, cat]) => {
+                if (cat.count === 0) return;
+                const card = document.createElement('div');
+                card.className = 'topic-card';
+                card.dataset.cat = id;
+                card.innerHTML = `
+                    <div class="topic-icon">${cat.icon}</div>
+                    <div class="topic-name">${cat.name}</div>
+                    <div class="topic-count">${cat.count} documents</div>
+                `;
+                card.addEventListener('click', () => selectCategory(id));
+                topicsGrid.appendChild(card);
+            });
+        }
+
+        function selectCategory(catId) {
+            activeCategory = catId;
+            document.querySelectorAll('.topic-card').forEach(c => {
+                c.classList.toggle('active', c.dataset.cat === catId);
+            });
+            applyFilters();
+        }
+
+        /* ===== RENDER REGULATIONS ===== */
+        const regsList = document.getElementById('regsList');
+
+        function getTagClass(type) {
+            const map = { 'Act': 'tag-act', 'Regulation': 'tag-regulation', 'Order': 'tag-order', 'Rules': 'tag-rules', 'Bill': 'tag-bill' };
+            return map[type] || 'tag-act';
+        }
+
+        function getIconBg(type) {
+            const map = {
+                'Act': 'background:var(--green-dim);border:1px solid rgba(74,222,128,0.12)',
+                'Regulation': 'background:var(--blue-dim);border:1px solid rgba(96,165,250,0.12)',
+                'Order': 'background:var(--gold-dim);border:1px solid rgba(192,192,192,0.12)',
+                'Rules': 'background:var(--rose-dim);border:1px solid rgba(251,113,133,0.12)',
+                'Bill': 'background:var(--teal-dim);border:1px solid rgba(45,212,191,0.12)'
+            };
+            return map[type] || map['Act'];
+        }
+
+        function renderRegs(filtered) {
+            const noResults = document.getElementById('noResults');
+            if (filtered.length === 0) {
+                regsList.innerHTML = '';
+                noResults.classList.add('visible');
+                return;
+            }
+            noResults.classList.remove('visible');
+
+            let html = '';
+            filtered.forEach((r, i) => {
+                const topicTags = r.topics.slice(0, 3).map(t => `<span class="tag tag-topic">${t}</span>`).join('');
+
+                html += `
+                <div class="reg-card" data-index="${regs.indexOf(r)}" onclick="openBrief(${regs.indexOf(r)})">
+                    <div class="reg-icon-wrap" style="${getIconBg(r.type)}">📄</div>
+                    <div class="reg-body">
+                        <div class="reg-top">
+                            <span class="tag ${getTagClass(r.type)}">${r.type}</span>
+                            <span class="reg-title">${escHtml(r.title)}</span>
+                        </div>
+                        <div class="reg-summary">${escHtml(r.summary)}</div>
+                        <div class="reg-tags">${topicTags}</div>
+                    </div>
+                    <div class="reg-action">View Brief ›</div>
+                </div>
+                `;
+            });
+            regsList.innerHTML = html;
+            document.getElementById('visibleCount').textContent = filtered.length;
+        }
+
+        function escHtml(s) {
+            const d = document.createElement('div');
+            d.textContent = s;
+            return d.innerHTML;
+        }
+
+        /* ===== BRIEF PANEL ===== */
+        const briefPanel = document.getElementById('briefPanel');
+        const panelOverlay = document.getElementById('panelOverlay');
+        const panelTitle = document.getElementById('panelTitle');
+        const panelMeta = document.getElementById('panelMeta');
+        const panelContent = document.getElementById('panelContent');
+        const panelFooter = document.getElementById('panelFooter');
+        const panelClose = document.getElementById('panelClose');
+
+        function openBrief(index) {
+            const r = regs[index];
+            if (!r) return;
+
+            panelTitle.textContent = r.title;
+            panelMeta.innerHTML = `
+                <span class="tag ${getTagClass(r.type)}">${r.type}</span>
+                <span style="font-size:12px;color:var(--text-muted);font-family:'Geologica',sans-serif">${r.category_name}</span>
+            `;
+
+            panelContent.innerHTML = r.brief_html || '<p>No brief available for this regulation.</p>';
+            panelContent.scrollTop = 0;
+
+            panelFooter.innerHTML = `
+                <a class="panel-btn panel-btn-primary" href="${r.pdf_url}" target="_blank" rel="noopener">
+                    📄 Download PDF
+                </a>
+                <button class="panel-btn panel-btn-secondary" onclick="closePanel()">
+                    Close
+                </button>
+            `;
+
+            briefPanel.classList.add('open');
+            panelOverlay.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePanel() {
+            briefPanel.classList.remove('open');
+            panelOverlay.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        panelClose.addEventListener('click', closePanel);
+        panelOverlay.addEventListener('click', closePanel);
+
+        /* ===== FILTERING ===== */
+        const searchInput = document.getElementById('searchInput');
+        const filterType = document.getElementById('filterType');
+        const clearBtn = document.getElementById('clearBtn');
+
+        function applyFilters() {
+            const q = searchInput.value.toLowerCase().trim();
+            const type = filterType.value;
+            const entity = document.getElementById('filterEntity').value;
+            const obligation = document.getElementById('filterObligation').value;
+
+            const hasFilters = q || type || entity || obligation || activeCategory;
+            clearBtn.classList.toggle('visible', !!hasFilters);
+
+            const filtered = regs.filter(r => {
+                if (activeCategory && r.category !== activeCategory) return false;
+                if (type && r.type !== type) return false;
+                if (entity && !r.regulated_entities.includes(entity)) return false;
+                if (obligation && !r.obligation_type.includes(obligation)) return false;
+                if (q) {
+                    const searchable = (r.title + ' ' + r.topics.join(' ') + ' ' + r.summary + ' ' + r.category_name + ' ' + r.regulated_entities.join(' ')).toLowerCase();
+                    if (!searchable.includes(q)) return false;
+                }
+                return true;
+            });
+
+            renderRegs(filtered);
+        }
+
+        searchInput.addEventListener('input', applyFilters);
+        filterType.addEventListener('change', applyFilters);
+        document.getElementById('filterEntity').addEventListener('change', applyFilters);
+        document.getElementById('filterObligation').addEventListener('change', applyFilters);
+
+        clearBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            filterType.value = '';
+            document.getElementById('filterEntity').value = '';
+            document.getElementById('filterObligation').value = '';
+            selectCategory('');
+        });
+
+        /* ===== KEYBOARD ===== */
+        document.addEventListener('keydown', e => {
+            if (e.key === '/' && document.activeElement !== searchInput) {
+                e.preventDefault();
+                searchInput.focus();
+            }
+            if (e.key === 'Escape') {
+                if (briefPanel.classList.contains('open')) {
+                    closePanel();
+                } else if (document.activeElement === searchInput) {
+                    searchInput.value = '';
+                    applyFilters();
+                    searchInput.blur();
+                }
+            }
+        });
+
+        /* ===== BACK TO TOP ===== */
+        const btt = document.getElementById('btt');
+        window.addEventListener('scroll', () => btt.classList.toggle('visible', window.scrollY > 400));
+        btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        /* ===== BOOT ===== */
+        loadData();
+    </script>
+</body>
+
+</html>

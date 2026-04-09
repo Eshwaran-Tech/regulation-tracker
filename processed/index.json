@@ -1,0 +1,3427 @@
+{
+  "metadata": {
+    "source": "Cayman Islands Monetary Authority (CIMA)",
+    "source_url": "https://www.cima.ky/acts-and-regulations",
+    "total_documents": 161,
+    "categories": {
+      "aml-financial-crime": {
+        "name": "AML & Financial Crime",
+        "icon": "🔒",
+        "description": "Anti-money laundering, proceeds of crime, counter-terrorism financing, and proliferation financing regulations.",
+        "count": 7
+      },
+      "banking-trust": {
+        "name": "Banking & Trust",
+        "icon": "🏦",
+        "description": "Regulations governing banks, trust companies, licensing, and related fees.",
+        "count": 7
+      },
+      "insurance": {
+        "name": "Insurance",
+        "icon": "📊",
+        "description": "Insurance industry regulation including licensing, solvency, reporting, and fees.",
+        "count": 24
+      },
+      "investment-funds": {
+        "name": "Investment Funds",
+        "icon": "💰",
+        "description": "Mutual funds, private funds, and related licensing, fees, and annual return regulations.",
+        "count": 24
+      },
+      "securities-investment": {
+        "name": "Securities & Investment",
+        "icon": "📈",
+        "description": "Securities investment business regulations including licensing, conduct, and financial requirements.",
+        "count": 16
+      },
+      "companies-corporate": {
+        "name": "Companies & Corporate",
+        "icon": "🏢",
+        "description": "Company management, limited liability companies, partnerships, beneficial ownership, and foundations.",
+        "count": 39
+      },
+      "directors-governance": {
+        "name": "Directors & Governance",
+        "icon": "👤",
+        "description": "Directors registration, licensing, and corporate governance regulations.",
+        "count": 5
+      },
+      "virtual-assets": {
+        "name": "Virtual Assets",
+        "icon": "💱",
+        "description": "Virtual asset service provider regulation, licensing, and compliance requirements.",
+        "count": 9
+      },
+      "monetary-authority": {
+        "name": "Monetary Authority",
+        "icon": "🏛️",
+        "description": "CIMA's own enabling legislation and administrative regulations.",
+        "count": 7
+      },
+      "money-services": {
+        "name": "Money Services",
+        "icon": "💸",
+        "description": "Money services business regulation, licensing, and compliance.",
+        "count": 3
+      },
+      "other-regulatory": {
+        "name": "Other Regulatory",
+        "icon": "📋",
+        "description": "Special economic zones, cooperative societies, development bank, dormant accounts, FOI, insolvency, public authorities, and other legislation.",
+        "count": 20
+      }
+    }
+  },
+  "regulations": [
+    {
+      "title": "Anti-Money Laundering (Amendment) Regulations, 2024",
+      "filename": "Anti-Money Laundering (Amendment) Regulations, 2024.md",
+      "category": "aml-financial-crime",
+      "category_name": "AML & Financial Crime",
+      "icon": "🔒",
+      "type": "Regulation",
+      "topics": [
+        "AML",
+        "CDD",
+        "KYC"
+      ],
+      "regulated_entities": [
+        "All Regulated Entities"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to aml, cdd, kyc. Part of the AML & Financial Crime regulatory framework.",
+      "pdf_url": "pdfs/Anti-Money Laundering (Amendment) Regulations, 2024.pdf",
+      "path": "aml-financial-crime/Anti-Money Laundering (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Anti-Money Laundering Regulations (2025 Revision)",
+      "filename": "Anti-Money Laundering Regulations (2025 Revision).md",
+      "category": "aml-financial-crime",
+      "category_name": "AML & Financial Crime",
+      "icon": "🔒",
+      "type": "Regulation",
+      "topics": [
+        "AML",
+        "CDD",
+        "KYC"
+      ],
+      "regulated_entities": [
+        "All Regulated Entities"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for aml, cdd, kyc under the AML & Financial Crime framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Anti-Money Laundering Regulations (2025 Revision).pdf",
+      "path": "aml-financial-crime/Anti-Money Laundering Regulations (2025 Revision).md"
+    },
+    {
+      "title": "Banks and Trust Companies (Amendment) Act 2023 (Commencement) Order 2024",
+      "filename": "Banks and Trust Companies (Amendment) Act 2023 (Commencement) Order 2024.md",
+      "category": "banking-trust",
+      "category_name": "Banking & Trust",
+      "icon": "🏦",
+      "type": "Order",
+      "topics": [
+        "Licensing"
+      ],
+      "regulated_entities": [
+        "Banks",
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Banking & Trust legislation.",
+      "pdf_url": "pdfs/Banks and Trust Companies (Amendment) Act 2023 (Commencement) Order 2024.pdf",
+      "path": "banking-trust/Banks and Trust Companies (Amendment) Act 2023 (Commencement) Order 2024.md"
+    },
+    {
+      "title": "Banks and Trust Companies (Amendment) Act 2024 (Commencement) Order 2024",
+      "filename": "Banks and Trust Companies (Amendment) Act 2024 (Commencement) Order 2024.md",
+      "category": "banking-trust",
+      "category_name": "Banking & Trust",
+      "icon": "🏦",
+      "type": "Order",
+      "topics": [
+        "Licensing"
+      ],
+      "regulated_entities": [
+        "Banks",
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Banking & Trust legislation.",
+      "pdf_url": "pdfs/Banks and Trust Companies (Amendment) Act 2024 (Commencement) Order 2024.pdf",
+      "path": "banking-trust/Banks and Trust Companies (Amendment) Act 2024 (Commencement) Order 2024.md"
+    },
+    {
+      "title": "Banks and Trust Companies (Amendment) Act, 2023",
+      "filename": "Banks and Trust Companies (Amendment) Act, 2023.md",
+      "category": "banking-trust",
+      "category_name": "Banking & Trust",
+      "icon": "🏦",
+      "type": "Act",
+      "topics": [
+        "Licensing"
+      ],
+      "regulated_entities": [
+        "Banks",
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing licensing in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Banking & Trust.",
+      "pdf_url": "pdfs/Banks and Trust Companies (Amendment) Act, 2023.pdf",
+      "path": "banking-trust/Banks and Trust Companies (Amendment) Act, 2023.md"
+    },
+    {
+      "title": "Banks and Trust Companies (Licence Applications and Fees) (Amendment) Regulations, 2025",
+      "filename": "Banks and Trust Companies (Licence Applications and Fees) (Amendment) Regulations, 2025.md",
+      "category": "banking-trust",
+      "category_name": "Banking & Trust",
+      "icon": "🏦",
+      "type": "Regulation",
+      "topics": [
+        "Licensing",
+        "Fees"
+      ],
+      "regulated_entities": [
+        "Banks",
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Fees & Applications",
+        "Licensing"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to licensing, fees. Part of the Banking & Trust regulatory framework.",
+      "pdf_url": "pdfs/Banks and Trust Companies (Licence Applications and Fees) (Amendment) Regulations, 2025.pdf",
+      "path": "banking-trust/Banks and Trust Companies (Licence Applications and Fees) (Amendment) Regulations, 2025.md"
+    },
+    {
+      "title": "Banks and Trust Companies (License Application and Fees) (Amendment Regulations 2024",
+      "filename": "Banks and Trust Companies (License Application and Fees) (Amendment Regulations 2024.md",
+      "category": "banking-trust",
+      "category_name": "Banking & Trust",
+      "icon": "🏦",
+      "type": "Regulation",
+      "topics": [
+        "Licensing",
+        "Fees"
+      ],
+      "regulated_entities": [
+        "Banks",
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Fees & Applications",
+        "Licensing"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to licensing, fees. Part of the Banking & Trust regulatory framework.",
+      "pdf_url": "pdfs/Banks and Trust Companies (License Application and Fees) (Amendment Regulations 2024.pdf",
+      "path": "banking-trust/Banks and Trust Companies (License Application and Fees) (Amendment Regulations 2024.md"
+    },
+    {
+      "title": "Banks and Trust Companies (License Applications and Fees) Regulations (2021 Revision)",
+      "filename": "Banks and Trust Companies (License Applications and Fees) Regulations (2021 Revision).md",
+      "category": "banking-trust",
+      "category_name": "Banking & Trust",
+      "icon": "🏦",
+      "type": "Regulation",
+      "topics": [
+        "Licensing",
+        "Fees"
+      ],
+      "regulated_entities": [
+        "Banks",
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Fees & Applications",
+        "Licensing"
+      ],
+      "summary": "Sets out the fees and charges applicable to licensing, fees under the Banking & Trust framework.",
+      "pdf_url": "pdfs/Banks and Trust Companies (License Applications and Fees) Regulations (2021 Revision).pdf",
+      "path": "banking-trust/Banks and Trust Companies (License Applications and Fees) Regulations (2021 Revision).md"
+    },
+    {
+      "title": "Banks and Trust Companies Act (2025 Revision)",
+      "filename": "Banks and Trust Companies Act (2025 Revision).md",
+      "category": "banking-trust",
+      "category_name": "Banking & Trust",
+      "icon": "🏦",
+      "type": "Act",
+      "topics": [
+        "Licensing"
+      ],
+      "regulated_entities": [
+        "Banks",
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing licensing in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Banking & Trust.",
+      "pdf_url": "pdfs/Banks and Trust Companies Act (2025 Revision).pdf",
+      "path": "banking-trust/Banks and Trust Companies Act (2025 Revision).md"
+    },
+    {
+      "title": "Beneficial Ownership (Companies) Regulations (2022 Revision)",
+      "filename": "Beneficial Ownership (Companies) Regulations (2022 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for corporate, beneficial ownership, transparency under the Companies & Corporate framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Beneficial Ownership (Companies) Regulations (2022 Revision).pdf",
+      "path": "companies-corporate/Beneficial Ownership (Companies) Regulations (2022 Revision).md"
+    },
+    {
+      "title": "Beneficial Ownership (Limited Liability Companies) Regulations (2023 Revision)",
+      "filename": "Beneficial Ownership (Limited Liability Companies) Regulations (2023 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for corporate, beneficial ownership, transparency under the Companies & Corporate framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Beneficial Ownership (Limited Liability Companies) Regulations (2023 Revision).pdf",
+      "path": "companies-corporate/Beneficial Ownership (Limited Liability Companies) Regulations (2023 Revision).md"
+    },
+    {
+      "title": "Beneficial Ownership (Limited Liability Partnership) Regulations (2022 Revision)",
+      "filename": "Beneficial Ownership (Limited Liability Partnership) Regulations (2022 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for corporate, beneficial ownership, transparency under the Companies & Corporate framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Beneficial Ownership (Limited Liability Partnership) Regulations (2022 Revision).pdf",
+      "path": "companies-corporate/Beneficial Ownership (Limited Liability Partnership) Regulations (2022 Revision).md"
+    },
+    {
+      "title": "Beneficial Ownership Transparency (Access Restriction) Regulations, 2024",
+      "filename": "Beneficial Ownership Transparency (Access Restriction) Regulations, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for corporate, beneficial ownership, transparency under the Companies & Corporate framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Beneficial Ownership Transparency (Access Restriction) Regulations, 2024.pdf",
+      "path": "companies-corporate/Beneficial Ownership Transparency (Access Restriction) Regulations, 2024.md"
+    },
+    {
+      "title": "Beneficial Ownership Transparency (Amendment) Act, 2025",
+      "filename": "Beneficial Ownership Transparency (Amendment) Act, 2025.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate, beneficial ownership, transparency in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Beneficial Ownership Transparency (Amendment) Act, 2025.pdf",
+      "path": "companies-corporate/Beneficial Ownership Transparency (Amendment) Act, 2025.md"
+    },
+    {
+      "title": "Beneficial Ownership Transparency (Amendment) Bill, 2024",
+      "filename": "Beneficial Ownership Transparency (Amendment) Bill, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Bill",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "General"
+      ],
+      "summary": "Proposed legislation to amend the Companies & Corporate regulatory framework. Subject to parliamentary approval.",
+      "pdf_url": "pdfs/Beneficial Ownership Transparency (Amendment) Bill, 2024.pdf",
+      "path": "companies-corporate/Beneficial Ownership Transparency (Amendment) Bill, 2024.md"
+    },
+    {
+      "title": "Beneficial Ownership Transparency (Legitimate Interest Access) Regulations, 2024",
+      "filename": "Beneficial Ownership Transparency (Legitimate Interest Access) Regulations, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for corporate, beneficial ownership, transparency under the Companies & Corporate framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Beneficial Ownership Transparency (Legitimate Interest Access) Regulations, 2024.pdf",
+      "path": "companies-corporate/Beneficial Ownership Transparency (Legitimate Interest Access) Regulations, 2024.md"
+    },
+    {
+      "title": "Beneficial Ownership Transparency Act 2023 (Commencement) Order 2024",
+      "filename": "Beneficial Ownership Transparency Act 2023 (Commencement) Order 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Companies & Corporate legislation.",
+      "pdf_url": "pdfs/Beneficial Ownership Transparency Act 2023 (Commencement) Order 2024.pdf",
+      "path": "companies-corporate/Beneficial Ownership Transparency Act 2023 (Commencement) Order 2024.md"
+    },
+    {
+      "title": "Beneficial Ownership Transparency Act, 2023",
+      "filename": "Beneficial Ownership Transparency Act, 2023.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate, beneficial ownership, transparency in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Beneficial Ownership Transparency Act, 2023.pdf",
+      "path": "companies-corporate/Beneficial Ownership Transparency Act, 2023.md"
+    },
+    {
+      "title": "Beneficial Ownership Transparency Regulations, 2024",
+      "filename": "Beneficial Ownership Transparency Regulations, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "Beneficial Ownership",
+        "Transparency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for corporate, beneficial ownership, transparency under the Companies & Corporate framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Beneficial Ownership Transparency Regulations, 2024.pdf",
+      "path": "companies-corporate/Beneficial Ownership Transparency Regulations, 2024.md"
+    },
+    {
+      "title": "Building Societies Act (2020 Revision)",
+      "filename": "Building Societies Act (2020 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "General"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing general in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Building Societies Act (2020 Revision).pdf",
+      "path": "other-regulatory/Building Societies Act (2020 Revision).md"
+    },
+    {
+      "title": "Companies (Amendment and Validation) Act, 2024 (Commencement) Order, 2024",
+      "filename": "Companies (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Companies & Corporate legislation.",
+      "pdf_url": "pdfs/Companies (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.pdf",
+      "path": "companies-corporate/Companies (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.md"
+    },
+    {
+      "title": "Companies (Amendment and Validation) Act, 2024",
+      "filename": "Companies (Amendment and Validation) Act, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Companies (Amendment and Validation) Act, 2024.pdf",
+      "path": "companies-corporate/Companies (Amendment and Validation) Act, 2024.md"
+    },
+    {
+      "title": "Companies (Amendment of Schedule 4) Order, 2023",
+      "filename": "Companies (Amendment of Schedule 4) Order, 2023.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Executive order under the Companies & Corporate regulatory framework.",
+      "pdf_url": "pdfs/Companies (Amendment of Schedule 4) Order, 2023.pdf",
+      "path": "companies-corporate/Companies (Amendment of Schedule 4) Order, 2023.md"
+    },
+    {
+      "title": "Companies (Amendment of Schedule 5) Order, 2023",
+      "filename": "Companies (Amendment of Schedule 5) Order, 2023.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Executive order under the Companies & Corporate regulatory framework.",
+      "pdf_url": "pdfs/Companies (Amendment of Schedule 5) Order, 2023.pdf",
+      "path": "companies-corporate/Companies (Amendment of Schedule 5) Order, 2023.md"
+    },
+    {
+      "title": "Companies (Amendment) Act, 2023 (Commencement) Order, 2024",
+      "filename": "Companies (Amendment) Act, 2023 (Commencement) Order, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Companies & Corporate legislation.",
+      "pdf_url": "pdfs/Companies (Amendment) Act, 2023 (Commencement) Order, 2024.pdf",
+      "path": "companies-corporate/Companies (Amendment) Act, 2023 (Commencement) Order, 2024.md"
+    },
+    {
+      "title": "Companies (Amendment) Act, 2023",
+      "filename": "Companies (Amendment) Act, 2023.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Companies (Amendment) Act, 2023.pdf",
+      "path": "companies-corporate/Companies (Amendment) Act, 2023.md"
+    },
+    {
+      "title": "Companies (Amendment) Act, 2024 (Act 3 of 2024)",
+      "filename": "Companies (Amendment) Act, 2024 (Act 3 of 2024).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Companies (Amendment) Act, 2024 (Act 3 of 2024).pdf",
+      "path": "companies-corporate/Companies (Amendment) Act, 2024 (Act 3 of 2024).md"
+    },
+    {
+      "title": "Companies Act (2025 Revision)",
+      "filename": "Companies Act (2025 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "General"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing general in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Companies Act (2025 Revision).pdf",
+      "path": "other-regulatory/Companies Act (2025 Revision).md"
+    },
+    {
+      "title": "Companies Management (Amendment) (No.2) Act 2023 (Commencement) Order 2024",
+      "filename": "Companies Management (Amendment) (No.2) Act 2023 (Commencement) Order 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "Company Managers"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Companies & Corporate legislation.",
+      "pdf_url": "pdfs/Companies Management (Amendment) (No.2) Act 2023 (Commencement) Order 2024.pdf",
+      "path": "companies-corporate/Companies Management (Amendment) (No.2) Act 2023 (Commencement) Order 2024.md"
+    },
+    {
+      "title": "Companies Management (Amendment) (No.2) Act, 2023",
+      "filename": "Companies Management (Amendment) (No.2) Act, 2023.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "Company Managers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Companies Management (Amendment) (No.2) Act, 2023.pdf",
+      "path": "companies-corporate/Companies Management (Amendment) (No.2) Act, 2023.md"
+    },
+    {
+      "title": "Companies Management (Amendment) Act, 2024",
+      "filename": "Companies Management (Amendment) Act, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "Company Managers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Companies Management (Amendment) Act, 2024.pdf",
+      "path": "companies-corporate/Companies Management (Amendment) Act, 2024.md"
+    },
+    {
+      "title": "Companies Management (Amendment) Regulations, 2024",
+      "filename": "Companies Management (Amendment) Regulations, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "Company Managers"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to corporate. Part of the Companies & Corporate regulatory framework.",
+      "pdf_url": "pdfs/Companies Management (Amendment) Regulations, 2024.pdf",
+      "path": "companies-corporate/Companies Management (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Companies Management Act (2025 Revision)",
+      "filename": "Companies Management Act (2025 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "Company Managers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Companies Management Act (2025 Revision).pdf",
+      "path": "companies-corporate/Companies Management Act (2025 Revision).md"
+    },
+    {
+      "title": "Companies Management Regulations (2018 Revision)",
+      "filename": "Companies Management Regulations (2018 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "Company Managers"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for corporate under the Companies & Corporate framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Companies Management Regulations (2018 Revision).pdf",
+      "path": "companies-corporate/Companies Management Regulations (2018 Revision).md"
+    },
+    {
+      "title": "Companies Winding Up Rules (2023 Consolidation)",
+      "filename": "Companies Winding Up Rules (2023 Consolidation).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Rules",
+      "topics": [
+        "General"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "General"
+      ],
+      "summary": "Procedural rules governing general under the Other Regulatory framework.",
+      "pdf_url": "pdfs/Companies Winding Up Rules (2023 Consolidation).pdf",
+      "path": "other-regulatory/Companies Winding Up Rules (2023 Consolidation).md"
+    },
+    {
+      "title": "Cooperative Societies Act (2020 Revision)",
+      "filename": "Cooperative Societies Act (2020 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "Cooperatives"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing cooperatives in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Cooperative Societies Act (2020 Revision).pdf",
+      "path": "other-regulatory/Cooperative Societies Act (2020 Revision).md"
+    },
+    {
+      "title": "Cooperative Societies Regulations (1997 Revision)",
+      "filename": "Cooperative Societies Regulations (1997 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Regulation",
+      "topics": [
+        "Cooperatives"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for cooperatives under the Other Regulatory framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Cooperative Societies Regulations (1997 Revision).pdf",
+      "path": "other-regulatory/Cooperative Societies Regulations (1997 Revision).md"
+    },
+    {
+      "title": "Development Bank Act (2018 Revision)",
+      "filename": "Development Bank Act (2018 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "Development"
+      ],
+      "regulated_entities": [
+        "Banks"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing development in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Development Bank Act (2018 Revision).pdf",
+      "path": "other-regulatory/Development Bank Act (2018 Revision).md"
+    },
+    {
+      "title": "Directors Registration and Licensing (Amendment) Act 2015",
+      "filename": "Directors Registration and Licensing (Amendment) Act 2015.md",
+      "category": "directors-governance",
+      "category_name": "Directors & Governance",
+      "icon": "👤",
+      "type": "Act",
+      "topics": [
+        "Governance",
+        "Directors"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Licensing"
+      ],
+      "summary": "Primary legislation governing governance, directors in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Directors & Governance.",
+      "pdf_url": "pdfs/Directors Registration and Licensing (Amendment) Act 2015.pdf",
+      "path": "directors-governance/Directors Registration and Licensing (Amendment) Act 2015.md"
+    },
+    {
+      "title": "Directors Registration and Licensing (Amendment) Act 2023",
+      "filename": "Directors Registration and Licensing (Amendment) Act 2023.md",
+      "category": "directors-governance",
+      "category_name": "Directors & Governance",
+      "icon": "👤",
+      "type": "Act",
+      "topics": [
+        "Governance",
+        "Directors"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Licensing"
+      ],
+      "summary": "Primary legislation governing governance, directors in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Directors & Governance.",
+      "pdf_url": "pdfs/Directors Registration and Licensing (Amendment) Act 2023.pdf",
+      "path": "directors-governance/Directors Registration and Licensing (Amendment) Act 2023.md"
+    },
+    {
+      "title": "Directors Registration and Licensing (Amendment) Act, 2019",
+      "filename": "Directors Registration and Licensing (Amendment) Act, 2019.md",
+      "category": "directors-governance",
+      "category_name": "Directors & Governance",
+      "icon": "👤",
+      "type": "Act",
+      "topics": [
+        "Governance",
+        "Directors"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Licensing"
+      ],
+      "summary": "Primary legislation governing governance, directors in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Directors & Governance.",
+      "pdf_url": "pdfs/Directors Registration and Licensing (Amendment) Act, 2019.pdf",
+      "path": "directors-governance/Directors Registration and Licensing (Amendment) Act, 2019.md"
+    },
+    {
+      "title": "Directors Registration and Licensing (Registration and Licensing) Regulations, 2014",
+      "filename": "Directors Registration and Licensing (Registration and Licensing) Regulations, 2014.md",
+      "category": "directors-governance",
+      "category_name": "Directors & Governance",
+      "icon": "👤",
+      "type": "Regulation",
+      "topics": [
+        "Governance",
+        "Directors"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Licensing"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for governance, directors under the Directors & Governance framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Directors Registration and Licensing (Registration and Licensing) Regulations, 2014.pdf",
+      "path": "directors-governance/Directors Registration and Licensing (Registration and Licensing) Regulations, 2014.md"
+    },
+    {
+      "title": "Directors Registration and Licensing Act, 2014",
+      "filename": "Directors Registration and Licensing Act, 2014.md",
+      "category": "directors-governance",
+      "category_name": "Directors & Governance",
+      "icon": "👤",
+      "type": "Act",
+      "topics": [
+        "Governance",
+        "Directors"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Licensing"
+      ],
+      "summary": "Primary legislation governing governance, directors in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Directors & Governance.",
+      "pdf_url": "pdfs/Directors Registration and Licensing Act, 2014.pdf",
+      "path": "directors-governance/Directors Registration and Licensing Act, 2014.md"
+    },
+    {
+      "title": "Dormant Accounts (Forms) (Amendment) Regulations, 2010",
+      "filename": "Dormant Accounts (Forms) (Amendment) Regulations, 2010.md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Regulation",
+      "topics": [
+        "Dormant Accounts"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to dormant accounts. Part of the Other Regulatory regulatory framework.",
+      "pdf_url": "pdfs/Dormant Accounts (Forms) (Amendment) Regulations, 2010.pdf",
+      "path": "other-regulatory/Dormant Accounts (Forms) (Amendment) Regulations, 2010.md"
+    },
+    {
+      "title": "Dormant Accounts (Forms) Regulations, 2010",
+      "filename": "Dormant Accounts (Forms) Regulations, 2010.md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Regulation",
+      "topics": [
+        "Dormant Accounts"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for dormant accounts under the Other Regulatory framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Dormant Accounts (Forms) Regulations, 2010.pdf",
+      "path": "other-regulatory/Dormant Accounts (Forms) Regulations, 2010.md"
+    },
+    {
+      "title": "Dormant Accounts Act (2011 Revision)",
+      "filename": "Dormant Accounts Act (2011 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "Dormant Accounts"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing dormant accounts in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Dormant Accounts Act (2011 Revision).pdf",
+      "path": "other-regulatory/Dormant Accounts Act (2011 Revision).md"
+    },
+    {
+      "title": "Foreign Bankruptcy Proceedings (International Cooperation) Rules (SL 92 of 2017)",
+      "filename": "Foreign Bankruptcy Proceedings (International Cooperation) Rules (SL 92 of 2017).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Rules",
+      "topics": [
+        "Insolvency"
+      ],
+      "regulated_entities": [
+        "Banks"
+      ],
+      "obligation_type": [
+        "General"
+      ],
+      "summary": "Procedural rules governing insolvency under the Other Regulatory framework.",
+      "pdf_url": "pdfs/Foreign Bankruptcy Proceedings (International Cooperation) Rules (SL 92 of 2017).pdf",
+      "path": "other-regulatory/Foreign Bankruptcy Proceedings (International Cooperation) Rules (SL 92 of 2017).md"
+    },
+    {
+      "title": "Foundations Companies (Fees) Regulations, 2017",
+      "filename": "Foundations Companies (Fees) Regulations, 2017.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "Foundations"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Sets out the fees and charges applicable to corporate, foundations under the Companies & Corporate framework.",
+      "pdf_url": "pdfs/Foundations Companies (Fees) Regulations, 2017.pdf",
+      "path": "companies-corporate/Foundations Companies (Fees) Regulations, 2017.md"
+    },
+    {
+      "title": "Foundations Companies Act (2025 Revision)",
+      "filename": "Foundations Companies Act (2025 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate",
+        "Foundations"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate, foundations in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Foundations Companies Act (2025 Revision).pdf",
+      "path": "companies-corporate/Foundations Companies Act (2025 Revision).md"
+    },
+    {
+      "title": "Freedom of Information (General) Regulations (2021 Revision)",
+      "filename": "Freedom of Information (General) Regulations (2021 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Regulation",
+      "topics": [
+        "FOI"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for foi under the Other Regulatory framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Freedom of Information (General) Regulations (2021 Revision).pdf",
+      "path": "other-regulatory/Freedom of Information (General) Regulations (2021 Revision).md"
+    },
+    {
+      "title": "Freedom of Information (Information Commissioner) Regulations 2008",
+      "filename": "Freedom of Information (Information Commissioner) Regulations 2008.md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Regulation",
+      "topics": [
+        "FOI"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for foi under the Other Regulatory framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Freedom of Information (Information Commissioner) Regulations 2008.pdf",
+      "path": "other-regulatory/Freedom of Information (Information Commissioner) Regulations 2008.md"
+    },
+    {
+      "title": "Freedom of Information Act (2021 Revision)",
+      "filename": "Freedom of Information Act (2021 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "FOI"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing foi in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Freedom of Information Act (2021 Revision).pdf",
+      "path": "other-regulatory/Freedom of Information Act (2021 Revision).md"
+    },
+    {
+      "title": "Insolvency Practitioners (Amendment) Regulations, 2024",
+      "filename": "Insolvency Practitioners (Amendment) Regulations, 2024.md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Regulation",
+      "topics": [
+        "Insolvency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Financial Requirements"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to insolvency. Part of the Other Regulatory regulatory framework.",
+      "pdf_url": "pdfs/Insolvency Practitioners (Amendment) Regulations, 2024.pdf",
+      "path": "other-regulatory/Insolvency Practitioners (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Insolvency Practitioners Regulations (2023 Consolidation)",
+      "filename": "Insolvency Practitioners Regulations (2023 Consolidation).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Regulation",
+      "topics": [
+        "Insolvency"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Financial Requirements"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for insolvency under the Other Regulatory framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Insolvency Practitioners Regulations (2023 Consolidation).pdf",
+      "path": "other-regulatory/Insolvency Practitioners Regulations (2023 Consolidation).md"
+    },
+    {
+      "title": "Insurance (Amendment and Validation) Act, 2024 (Commencement) Order, 2024",
+      "filename": "Insurance (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Order",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Insurance legislation.",
+      "pdf_url": "pdfs/Insurance (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.pdf",
+      "path": "insurance/Insurance (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.md"
+    },
+    {
+      "title": "Insurance (Amendment and Validation) Act, 2024",
+      "filename": "Insurance (Amendment and Validation) Act, 2024.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Amendment and Validation) Act, 2024.pdf",
+      "path": "insurance/Insurance (Amendment and Validation) Act, 2024.md"
+    },
+    {
+      "title": "Insurance (Amendment) (No. 2) Act, 2023",
+      "filename": "Insurance (Amendment) (No. 2) Act, 2023.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Amendment) (No. 2) Act, 2023.pdf",
+      "path": "insurance/Insurance (Amendment) (No. 2) Act, 2023.md"
+    },
+    {
+      "title": "Insurance (Amendment) (No.2) Act 2023 (Commencement) Order 2024",
+      "filename": "Insurance (Amendment) (No.2) Act 2023 (Commencement) Order 2024.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Order",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Insurance legislation.",
+      "pdf_url": "pdfs/Insurance (Amendment) (No.2) Act 2023 (Commencement) Order 2024.pdf",
+      "path": "insurance/Insurance (Amendment) (No.2) Act 2023 (Commencement) Order 2024.md"
+    },
+    {
+      "title": "Insurance (Amendment) Act 2017",
+      "filename": "Insurance (Amendment) Act 2017.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Amendment) Act 2017.pdf",
+      "path": "insurance/Insurance (Amendment) Act 2017.md"
+    },
+    {
+      "title": "Insurance (Amendment) Act 2022",
+      "filename": "Insurance (Amendment) Act 2022.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Amendment) Act 2022.pdf",
+      "path": "insurance/Insurance (Amendment) Act 2022.md"
+    },
+    {
+      "title": "Insurance (Amendment) Act 2023",
+      "filename": "Insurance (Amendment) Act 2023.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Amendment) Act 2023.pdf",
+      "path": "insurance/Insurance (Amendment) Act 2023.md"
+    },
+    {
+      "title": "Insurance (Amendment) Act, 2012",
+      "filename": "Insurance (Amendment) Act, 2012.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Amendment) Act, 2012.pdf",
+      "path": "insurance/Insurance (Amendment) Act, 2012.md"
+    },
+    {
+      "title": "Insurance (Amendment) Act, 2013",
+      "filename": "Insurance (Amendment) Act, 2013.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Amendment) Act, 2013.pdf",
+      "path": "insurance/Insurance (Amendment) Act, 2013.md"
+    },
+    {
+      "title": "Insurance (Amendment) Act, 2019",
+      "filename": "Insurance (Amendment) Act, 2019.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Amendment) Act, 2019.pdf",
+      "path": "insurance/Insurance (Amendment) Act, 2019.md"
+    },
+    {
+      "title": "Insurance (Applications and Fees) (Amendment) Regulations, 2013",
+      "filename": "Insurance (Applications and Fees) (Amendment) Regulations, 2013.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance",
+        "Fees"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to insurance, fees. Part of the Insurance regulatory framework.",
+      "pdf_url": "pdfs/Insurance (Applications and Fees) (Amendment) Regulations, 2013.pdf",
+      "path": "insurance/Insurance (Applications and Fees) (Amendment) Regulations, 2013.md"
+    },
+    {
+      "title": "Insurance (Applications and Fees) (Amendment) Regulations, 2024",
+      "filename": "Insurance (Applications and Fees) (Amendment) Regulations, 2024.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance",
+        "Fees"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to insurance, fees. Part of the Insurance regulatory framework.",
+      "pdf_url": "pdfs/Insurance (Applications and Fees) (Amendment) Regulations, 2024.pdf",
+      "path": "insurance/Insurance (Applications and Fees) (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Insurance (Applications and Fees) (Amendment) Regulations, 2025",
+      "filename": "Insurance (Applications and Fees) (Amendment) Regulations, 2025.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance",
+        "Fees"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to insurance, fees. Part of the Insurance regulatory framework.",
+      "pdf_url": "pdfs/Insurance (Applications and Fees) (Amendment) Regulations, 2025.pdf",
+      "path": "insurance/Insurance (Applications and Fees) (Amendment) Regulations, 2025.md"
+    },
+    {
+      "title": "Insurance (Applications and Fees) Regulations, 2012",
+      "filename": "Insurance (Applications and Fees) Regulations, 2012.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance",
+        "Fees"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Sets out the fees and charges applicable to insurance, fees under the Insurance framework.",
+      "pdf_url": "pdfs/Insurance (Applications and Fees) Regulations, 2012.pdf",
+      "path": "insurance/Insurance (Applications and Fees) Regulations, 2012.md"
+    },
+    {
+      "title": "Insurance (Capital and Solvency) (Class A Insurers) Regulations, 2012",
+      "filename": "Insurance (Capital and Solvency) (Class A Insurers) Regulations, 2012.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance",
+        "Solvency"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Financial Requirements"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for insurance, solvency under the Insurance framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Insurance (Capital and Solvency) (Class A Insurers) Regulations, 2012.pdf",
+      "path": "insurance/Insurance (Capital and Solvency) (Class A Insurers) Regulations, 2012.md"
+    },
+    {
+      "title": "Insurance (Capital and Solvency) (Classes B, C and D Insurers) Regulations (2018 Revision)",
+      "filename": "Insurance (Capital and Solvency) (Classes B, C and D Insurers) Regulations (2018 Revision).md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance",
+        "Solvency"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Financial Requirements"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for insurance, solvency under the Insurance framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Insurance (Capital and Solvency) (Classes B, C and D Insurers) Regulations (2018 Revision).pdf",
+      "path": "insurance/Insurance (Capital and Solvency) (Classes B, C and D Insurers) Regulations (2018 Revision).md"
+    },
+    {
+      "title": "Insurance (Exemption) Regulations 2004",
+      "filename": "Insurance (Exemption) Regulations 2004.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for insurance under the Insurance framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Insurance (Exemption) Regulations 2004.pdf",
+      "path": "insurance/Insurance (Exemption) Regulations 2004.md"
+    },
+    {
+      "title": "Insurance (Forms) Regulations (2003 Revision)",
+      "filename": "Insurance (Forms) Regulations (2003 Revision).md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for insurance under the Insurance framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Insurance (Forms) Regulations (2003 Revision).pdf",
+      "path": "insurance/Insurance (Forms) Regulations (2003 Revision).md"
+    },
+    {
+      "title": "Insurance (Portfolio Insurance Companies) (Amendments) Regulations, 2024",
+      "filename": "Insurance (Portfolio Insurance Companies) (Amendments) Regulations, 2024.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to insurance. Part of the Insurance regulatory framework.",
+      "pdf_url": "pdfs/Insurance (Portfolio Insurance Companies) (Amendments) Regulations, 2024.pdf",
+      "path": "insurance/Insurance (Portfolio Insurance Companies) (Amendments) Regulations, 2024.md"
+    },
+    {
+      "title": "Insurance (Portfolio Insurance Companies) Regulations, 2015",
+      "filename": "Insurance (Portfolio Insurance Companies) Regulations, 2015.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for insurance under the Insurance framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Insurance (Portfolio Insurance Companies) Regulations, 2015.pdf",
+      "path": "insurance/Insurance (Portfolio Insurance Companies) Regulations, 2015.md"
+    },
+    {
+      "title": "Insurance (Reporting) Regulations, 2013",
+      "filename": "Insurance (Reporting) Regulations, 2013.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance",
+        "Reporting"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Reporting"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for insurance, reporting under the Insurance framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Insurance (Reporting) Regulations, 2013.pdf",
+      "path": "insurance/Insurance (Reporting) Regulations, 2013.md"
+    },
+    {
+      "title": "Insurance (Validation) Act, 2013",
+      "filename": "Insurance (Validation) Act, 2013.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance (Validation) Act, 2013.pdf",
+      "path": "insurance/Insurance (Validation) Act, 2013.md"
+    },
+    {
+      "title": "Insurance (Variation of Fees) Regulations, 2009",
+      "filename": "Insurance (Variation of Fees) Regulations, 2009.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Regulation",
+      "topics": [
+        "Insurance",
+        "Fees"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Sets out the fees and charges applicable to insurance, fees under the Insurance framework.",
+      "pdf_url": "pdfs/Insurance (Variation of Fees) Regulations, 2009.pdf",
+      "path": "insurance/Insurance (Variation of Fees) Regulations, 2009.md"
+    },
+    {
+      "title": "Insurance Act, 2010",
+      "filename": "Insurance Act, 2010.md",
+      "category": "insurance",
+      "category_name": "Insurance",
+      "icon": "📊",
+      "type": "Act",
+      "topics": [
+        "Insurance"
+      ],
+      "regulated_entities": [
+        "Insurers"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing insurance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Insurance.",
+      "pdf_url": "pdfs/Insurance Act, 2010.pdf",
+      "path": "insurance/Insurance Act, 2010.md"
+    },
+    {
+      "title": "Limited Liabilities Companies and (Amendment and Validation) Act, 2024 (Commencement) Order 2024",
+      "filename": "Limited Liabilities Companies and (Amendment and Validation) Act, 2024 (Commencement) Order 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Companies & Corporate legislation.",
+      "pdf_url": "pdfs/Limited Liabilities Companies and (Amendment and Validation) Act, 2024 (Commencement) Order 2024.pdf",
+      "path": "companies-corporate/Limited Liabilities Companies and (Amendment and Validation) Act, 2024 (Commencement) Order 2024.md"
+    },
+    {
+      "title": "Limited Liabilities Companies and (Amendment) Act, 2023 (Commencement), Order 2024",
+      "filename": "Limited Liabilities Companies and (Amendment) Act, 2023 (Commencement), Order 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Companies & Corporate legislation.",
+      "pdf_url": "pdfs/Limited Liabilities Companies and (Amendment) Act, 2023 (Commencement), Order 2024.pdf",
+      "path": "companies-corporate/Limited Liabilities Companies and (Amendment) Act, 2023 (Commencement), Order 2024.md"
+    },
+    {
+      "title": "Limited Liabilities Partnership (Amendment and Validation) Act, 2024, Commencement Order (2024)",
+      "filename": "Limited Liabilities Partnership (Amendment and Validation) Act, 2024, Commencement Order (2024).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Companies & Corporate legislation.",
+      "pdf_url": "pdfs/Limited Liabilities Partnership (Amendment and Validation) Act, 2024, Commencement Order (2024).pdf",
+      "path": "companies-corporate/Limited Liabilities Partnership (Amendment and Validation) Act, 2024, Commencement Order (2024).md"
+    },
+    {
+      "title": "Limited Liabilities Partnership (Amendment and Validation) Act, 2024",
+      "filename": "Limited Liabilities Partnership (Amendment and Validation) Act, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Limited Liabilities Partnership (Amendment and Validation) Act, 2024.pdf",
+      "path": "companies-corporate/Limited Liabilities Partnership (Amendment and Validation) Act, 2024.md"
+    },
+    {
+      "title": "Limited Liability Companies (Amendment and Validation) Act, 2024",
+      "filename": "Limited Liability Companies (Amendment and Validation) Act, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate, llc/llp in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Limited Liability Companies (Amendment and Validation) Act, 2024.pdf",
+      "path": "companies-corporate/Limited Liability Companies (Amendment and Validation) Act, 2024.md"
+    },
+    {
+      "title": "Limited Liability Companies (Fees) (Amendment) (No. 2) Regulations, 2024",
+      "filename": "Limited Liability Companies (Fees) (Amendment) (No. 2) Regulations, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to corporate, llc/llp. Part of the Companies & Corporate regulatory framework.",
+      "pdf_url": "pdfs/Limited Liability Companies (Fees) (Amendment) (No. 2) Regulations, 2024.pdf",
+      "path": "companies-corporate/Limited Liability Companies (Fees) (Amendment) (No. 2) Regulations, 2024.md"
+    },
+    {
+      "title": "Limited Liability Companies (Fees) (Amendment) Regulations, 2024",
+      "filename": "Limited Liability Companies (Fees) (Amendment) Regulations, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to corporate, llc/llp. Part of the Companies & Corporate regulatory framework.",
+      "pdf_url": "pdfs/Limited Liability Companies (Fees) (Amendment) Regulations, 2024.pdf",
+      "path": "companies-corporate/Limited Liability Companies (Fees) (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Limited Liability Companies Act (2025 Revision)",
+      "filename": "Limited Liability Companies Act (2025 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate, llc/llp in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Limited Liability Companies Act (2025 Revision).pdf",
+      "path": "companies-corporate/Limited Liability Companies Act (2025 Revision).md"
+    },
+    {
+      "title": "Limited Liability Companies Act (Fees) Regulations, (2020 Revision)",
+      "filename": "Limited Liability Companies Act (Fees) Regulations, (2020 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Sets out the fees and charges applicable to corporate, llc/llp under the Companies & Corporate framework.",
+      "pdf_url": "pdfs/Limited Liability Companies Act (Fees) Regulations, (2020 Revision).pdf",
+      "path": "companies-corporate/Limited Liability Companies Act (Fees) Regulations, (2020 Revision).md"
+    },
+    {
+      "title": "Limited Liability Partnership (Amendment) Act 2023 (Commencement) Order 2024",
+      "filename": "Limited Liability Partnership (Amendment) Act 2023 (Commencement) Order 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Order",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Companies & Corporate legislation.",
+      "pdf_url": "pdfs/Limited Liability Partnership (Amendment) Act 2023 (Commencement) Order 2024.pdf",
+      "path": "companies-corporate/Limited Liability Partnership (Amendment) Act 2023 (Commencement) Order 2024.md"
+    },
+    {
+      "title": "Limited Liability Partnership (Fees) (Amendment) (No.2) Regulations,2024",
+      "filename": "Limited Liability Partnership (Fees) (Amendment) (No.2) Regulations,2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to corporate, llc/llp. Part of the Companies & Corporate regulatory framework.",
+      "pdf_url": "pdfs/Limited Liability Partnership (Fees) (Amendment) (No.2) Regulations,2024.pdf",
+      "path": "companies-corporate/Limited Liability Partnership (Fees) (Amendment) (No.2) Regulations,2024.md"
+    },
+    {
+      "title": "Limited Liability Partnership (Fees) Regulations (2025 Revision)",
+      "filename": "Limited Liability Partnership (Fees) Regulations (2025 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Sets out the fees and charges applicable to corporate, llc/llp under the Companies & Corporate framework.",
+      "pdf_url": "pdfs/Limited Liability Partnership (Fees) Regulations (2025 Revision).pdf",
+      "path": "companies-corporate/Limited Liability Partnership (Fees) Regulations (2025 Revision).md"
+    },
+    {
+      "title": "Limited Liability Partnership Act (2025 Revision)",
+      "filename": "Limited Liability Partnership Act (2025 Revision).md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Act",
+      "topics": [
+        "Corporate",
+        "LLC/LLP"
+      ],
+      "regulated_entities": [
+        "LLCs/LLPs"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing corporate, llc/llp in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Companies & Corporate.",
+      "pdf_url": "pdfs/Limited Liability Partnership Act (2025 Revision).pdf",
+      "path": "companies-corporate/Limited Liability Partnership Act (2025 Revision).md"
+    },
+    {
+      "title": "Monetary Authority (Administrative Fines) (Amendment) Regulations 2024",
+      "filename": "Monetary Authority (Administrative Fines) (Amendment) Regulations 2024.md",
+      "category": "monetary-authority",
+      "category_name": "Monetary Authority",
+      "icon": "🏛️",
+      "type": "Regulation",
+      "topics": [
+        "CIMA",
+        "Enforcement"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Enforcement"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to cima, enforcement. Part of the Monetary Authority regulatory framework.",
+      "pdf_url": "pdfs/Monetary Authority (Administrative Fines) (Amendment) Regulations 2024.pdf",
+      "path": "monetary-authority/Monetary Authority (Administrative Fines) (Amendment) Regulations 2024.md"
+    },
+    {
+      "title": "Monetary Authority (Administrative Fines) Regulations (2025 Revision)",
+      "filename": "Monetary Authority (Administrative Fines) Regulations (2025 Revision).md",
+      "category": "monetary-authority",
+      "category_name": "Monetary Authority",
+      "icon": "🏛️",
+      "type": "Regulation",
+      "topics": [
+        "CIMA",
+        "Enforcement"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Enforcement"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for cima, enforcement under the Monetary Authority framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Monetary Authority (Administrative Fines) Regulations (2025 Revision).pdf",
+      "path": "monetary-authority/Monetary Authority (Administrative Fines) Regulations (2025 Revision).md"
+    },
+    {
+      "title": "Monetary Authority (Amendment and Validation) Act, (Commencement Order), 2024",
+      "filename": "Monetary Authority (Amendment and Validation) Act, (Commencement Order), 2024.md",
+      "category": "monetary-authority",
+      "category_name": "Monetary Authority",
+      "icon": "🏛️",
+      "type": "Order",
+      "topics": [
+        "CIMA"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Monetary Authority legislation.",
+      "pdf_url": "pdfs/Monetary Authority (Amendment and Validation) Act, (Commencement Order), 2024.pdf",
+      "path": "monetary-authority/Monetary Authority (Amendment and Validation) Act, (Commencement Order), 2024.md"
+    },
+    {
+      "title": "Monetary Authority (Amendment and Validation) Act, 2024 (Act 17 of 2024)",
+      "filename": "Monetary Authority (Amendment and Validation) Act, 2024 (Act 17 of 2024).md",
+      "category": "monetary-authority",
+      "category_name": "Monetary Authority",
+      "icon": "🏛️",
+      "type": "Act",
+      "topics": [
+        "CIMA"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing cima in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Monetary Authority.",
+      "pdf_url": "pdfs/Monetary Authority (Amendment and Validation) Act, 2024 (Act 17 of 2024).pdf",
+      "path": "monetary-authority/Monetary Authority (Amendment and Validation) Act, 2024 (Act 17 of 2024).md"
+    },
+    {
+      "title": "Monetary Authority (Amendment) Act 2023",
+      "filename": "Monetary Authority (Amendment) Act 2023.md",
+      "category": "monetary-authority",
+      "category_name": "Monetary Authority",
+      "icon": "🏛️",
+      "type": "Act",
+      "topics": [
+        "CIMA"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing cima in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Monetary Authority.",
+      "pdf_url": "pdfs/Monetary Authority (Amendment) Act 2023.pdf",
+      "path": "monetary-authority/Monetary Authority (Amendment) Act 2023.md"
+    },
+    {
+      "title": "Monetary Authority (Amendment) Act, 2020",
+      "filename": "Monetary Authority (Amendment) Act, 2020.md",
+      "category": "monetary-authority",
+      "category_name": "Monetary Authority",
+      "icon": "🏛️",
+      "type": "Act",
+      "topics": [
+        "CIMA"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing cima in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Monetary Authority.",
+      "pdf_url": "pdfs/Monetary Authority (Amendment) Act, 2020.pdf",
+      "path": "monetary-authority/Monetary Authority (Amendment) Act, 2020.md"
+    },
+    {
+      "title": "Monetary Authority Act (2020 Revision)",
+      "filename": "Monetary Authority Act (2020 Revision).md",
+      "category": "monetary-authority",
+      "category_name": "Monetary Authority",
+      "icon": "🏛️",
+      "type": "Act",
+      "topics": [
+        "CIMA"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing cima in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Monetary Authority.",
+      "pdf_url": "pdfs/Monetary Authority Act (2020 Revision).pdf",
+      "path": "monetary-authority/Monetary Authority Act (2020 Revision).md"
+    },
+    {
+      "title": "Money Services Act (2024 Revision)",
+      "filename": "Money Services Act (2024 Revision).md",
+      "category": "money-services",
+      "category_name": "Money Services",
+      "icon": "💸",
+      "type": "Act",
+      "topics": [
+        "Money Services",
+        "MSB"
+      ],
+      "regulated_entities": [
+        "MSBs"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing money services, msb in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Money Services.",
+      "pdf_url": "pdfs/Money Services Act (2024 Revision).pdf",
+      "path": "money-services/Money Services Act (2024 Revision).md"
+    },
+    {
+      "title": "Money Services Business Regulations (2020 Revision)",
+      "filename": "Money Services Business Regulations (2020 Revision).md",
+      "category": "money-services",
+      "category_name": "Money Services",
+      "icon": "💸",
+      "type": "Regulation",
+      "topics": [
+        "Money Services",
+        "MSB"
+      ],
+      "regulated_entities": [
+        "MSBs"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for money services, msb under the Money Services framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Money Services Business Regulations (2020 Revision).pdf",
+      "path": "money-services/Money Services Business Regulations (2020 Revision).md"
+    },
+    {
+      "title": "Money Services Businesses (Amendment) Regulations, 2024",
+      "filename": "Money Services Businesses (Amendment) Regulations, 2024.md",
+      "category": "money-services",
+      "category_name": "Money Services",
+      "icon": "💸",
+      "type": "Regulation",
+      "topics": [
+        "Money Services",
+        "MSB"
+      ],
+      "regulated_entities": [
+        "MSBs"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to money services, msb. Part of the Money Services regulatory framework.",
+      "pdf_url": "pdfs/Money Services Businesses (Amendment) Regulations, 2024.pdf",
+      "path": "money-services/Money Services Businesses (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Mutual Fund (Amendment and Validation) Act, 2024 (Act 18 of 2024)",
+      "filename": "Mutual Fund (Amendment and Validation) Act, 2024 (Act 18 of 2024).md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Act",
+      "topics": [
+        "Funds",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing funds, mutual funds in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Investment Funds.",
+      "pdf_url": "pdfs/Mutual Fund (Amendment and Validation) Act, 2024 (Act 18 of 2024).pdf",
+      "path": "investment-funds/Mutual Fund (Amendment and Validation) Act, 2024 (Act 18 of 2024).md"
+    },
+    {
+      "title": "Mutual Fund Administrators Licence (Applications) Regulations 2001",
+      "filename": "Mutual Fund Administrators Licence (Applications) Regulations 2001.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Fees & Applications",
+        "Licensing"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for funds, mutual funds under the Investment Funds framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Mutual Fund Administrators Licence (Applications) Regulations 2001.pdf",
+      "path": "investment-funds/Mutual Fund Administrators Licence (Applications) Regulations 2001.md"
+    },
+    {
+      "title": "Mutual Funds (Amendment ) Act, 2023",
+      "filename": "Mutual Funds (Amendment ) Act, 2023.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Act",
+      "topics": [
+        "Funds",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing funds, mutual funds in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Investment Funds.",
+      "pdf_url": "pdfs/Mutual Funds (Amendment ) Act, 2023.pdf",
+      "path": "investment-funds/Mutual Funds (Amendment ) Act, 2023.md"
+    },
+    {
+      "title": "Mutual Funds (Amendment) Act 2023(Commencement) Order 2024",
+      "filename": "Mutual Funds (Amendment) Act 2023(Commencement) Order 2024.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Order",
+      "topics": [
+        "Funds",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Investment Funds legislation.",
+      "pdf_url": "pdfs/Mutual Funds (Amendment) Act 2023(Commencement) Order 2024.pdf",
+      "path": "investment-funds/Mutual Funds (Amendment) Act 2023(Commencement) Order 2024.md"
+    },
+    {
+      "title": "Mutual Funds (Annual Returns) (Amendment) Regulations, 2024",
+      "filename": "Mutual Funds (Annual Returns) (Amendment) Regulations, 2024.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Reporting",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Reporting"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to funds, reporting, mutual funds. Part of the Investment Funds regulatory framework.",
+      "pdf_url": "pdfs/Mutual Funds (Annual Returns) (Amendment) Regulations, 2024.pdf",
+      "path": "investment-funds/Mutual Funds (Annual Returns) (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Mutual Funds (Annual Returns) (Amendment) Regulations, 2025",
+      "filename": "Mutual Funds (Annual Returns) (Amendment) Regulations, 2025.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Reporting",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Reporting"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to funds, reporting, mutual funds. Part of the Investment Funds regulatory framework.",
+      "pdf_url": "pdfs/Mutual Funds (Annual Returns) (Amendment) Regulations, 2025.pdf",
+      "path": "investment-funds/Mutual Funds (Annual Returns) (Amendment) Regulations, 2025.md"
+    },
+    {
+      "title": "Mutual Funds (Annual Returns) Regulations (2021 Revision)",
+      "filename": "Mutual Funds (Annual Returns) Regulations (2021 Revision).md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Reporting",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Reporting"
+      ],
+      "summary": "Prescribes annual return filing requirements for regulated entities under the Investment Funds framework.",
+      "pdf_url": "pdfs/Mutual Funds (Annual Returns) Regulations (2021 Revision).pdf",
+      "path": "investment-funds/Mutual Funds (Annual Returns) Regulations (2021 Revision).md"
+    },
+    {
+      "title": "Mutual Funds (EU Connected Fund (Alternative Investment Fund Managers Directive)) Regulations, 2016",
+      "filename": "Mutual Funds (EU Connected Fund (Alternative Investment Fund Managers Directive)) Regulations, 2016.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for funds, mutual funds under the Investment Funds framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Mutual Funds (EU Connected Fund (Alternative Investment Fund Managers Directive)) Regulations, 2016.pdf",
+      "path": "investment-funds/Mutual Funds (EU Connected Fund (Alternative Investment Fund Managers Directive)) Regulations, 2016.md"
+    },
+    {
+      "title": "Mutual Funds (Fees) (Amendment) Regulations, 2024",
+      "filename": "Mutual Funds (Fees) (Amendment) Regulations, 2024.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Fees",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to funds, fees, mutual funds. Part of the Investment Funds regulatory framework.",
+      "pdf_url": "pdfs/Mutual Funds (Fees) (Amendment) Regulations, 2024.pdf",
+      "path": "investment-funds/Mutual Funds (Fees) (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Mutual Funds (Fees) (Amendment) Regulations, 2025",
+      "filename": "Mutual Funds (Fees) (Amendment) Regulations, 2025.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Fees",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to funds, fees, mutual funds. Part of the Investment Funds regulatory framework.",
+      "pdf_url": "pdfs/Mutual Funds (Fees) (Amendment) Regulations, 2025.pdf",
+      "path": "investment-funds/Mutual Funds (Fees) (Amendment) Regulations, 2025.md"
+    },
+    {
+      "title": "Mutual Funds (Fees) Regulations (2021 Revision)",
+      "filename": "Mutual Funds (Fees) Regulations (2021 Revision).md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Fees",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Sets out the fees and charges applicable to funds, fees, mutual funds under the Investment Funds framework.",
+      "pdf_url": "pdfs/Mutual Funds (Fees) Regulations (2021 Revision).pdf",
+      "path": "investment-funds/Mutual Funds (Fees) Regulations (2021 Revision).md"
+    },
+    {
+      "title": "Mutual Funds Act (2025 Revision)",
+      "filename": "Mutual Funds Act (2025 Revision).md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Act",
+      "topics": [
+        "Funds",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing funds, mutual funds in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Investment Funds.",
+      "pdf_url": "pdfs/Mutual Funds Act (2025 Revision).pdf",
+      "path": "investment-funds/Mutual Funds Act (2025 Revision).md"
+    },
+    {
+      "title": "Private Funds (Amendment and Validation) Act, 2024 (Commencement) Order, 2024",
+      "filename": "Private Funds (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Order",
+      "topics": [
+        "Funds",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Investment Funds legislation.",
+      "pdf_url": "pdfs/Private Funds (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.pdf",
+      "path": "investment-funds/Private Funds (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.md"
+    },
+    {
+      "title": "Private Funds (Amendment and Validation) Act, 2024",
+      "filename": "Private Funds (Amendment and Validation) Act, 2024.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Act",
+      "topics": [
+        "Funds",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing funds, private funds in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Investment Funds.",
+      "pdf_url": "pdfs/Private Funds (Amendment and Validation) Act, 2024.pdf",
+      "path": "investment-funds/Private Funds (Amendment and Validation) Act, 2024.md"
+    },
+    {
+      "title": "Private Funds (Annual Returns) (Amendment) Regulations, 2024",
+      "filename": "Private Funds (Annual Returns) (Amendment) Regulations, 2024.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Reporting",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Reporting"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to funds, reporting, private funds. Part of the Investment Funds regulatory framework.",
+      "pdf_url": "pdfs/Private Funds (Annual Returns) (Amendment) Regulations, 2024.pdf",
+      "path": "investment-funds/Private Funds (Annual Returns) (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Private Funds (Annual Returns) (Amendment) Regulations, 2025",
+      "filename": "Private Funds (Annual Returns) (Amendment) Regulations, 2025.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Reporting",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Reporting"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to funds, reporting, private funds. Part of the Investment Funds regulatory framework.",
+      "pdf_url": "pdfs/Private Funds (Annual Returns) (Amendment) Regulations, 2025.pdf",
+      "path": "investment-funds/Private Funds (Annual Returns) (Amendment) Regulations, 2025.md"
+    },
+    {
+      "title": "Private Funds (Annual Returns) Regulations, 2021",
+      "filename": "Private Funds (Annual Returns) Regulations, 2021.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Reporting",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Reporting"
+      ],
+      "summary": "Prescribes annual return filing requirements for regulated entities under the Investment Funds framework.",
+      "pdf_url": "pdfs/Private Funds (Annual Returns) Regulations, 2021.pdf",
+      "path": "investment-funds/Private Funds (Annual Returns) Regulations, 2021.md"
+    },
+    {
+      "title": "Private Funds (Fees) (Amendment) Regulations, 2025",
+      "filename": "Private Funds (Fees) (Amendment) Regulations, 2025.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Fees",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to funds, fees, private funds. Part of the Investment Funds regulatory framework.",
+      "pdf_url": "pdfs/Private Funds (Fees) (Amendment) Regulations, 2025.pdf",
+      "path": "investment-funds/Private Funds (Fees) (Amendment) Regulations, 2025.md"
+    },
+    {
+      "title": "Private Funds (Fees) Regulations, 2020",
+      "filename": "Private Funds (Fees) Regulations, 2020.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Fees",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Sets out the fees and charges applicable to funds, fees, private funds under the Investment Funds framework.",
+      "pdf_url": "pdfs/Private Funds (Fees) Regulations, 2020.pdf",
+      "path": "investment-funds/Private Funds (Fees) Regulations, 2020.md"
+    },
+    {
+      "title": "Private Funds (Fees) Regulations, 2024",
+      "filename": "Private Funds (Fees) Regulations, 2024.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Fees",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Fees & Applications"
+      ],
+      "summary": "Sets out the fees and charges applicable to funds, fees, private funds under the Investment Funds framework.",
+      "pdf_url": "pdfs/Private Funds (Fees) Regulations, 2024.pdf",
+      "path": "investment-funds/Private Funds (Fees) Regulations, 2024.md"
+    },
+    {
+      "title": "Private Funds (Savings and Transitional Provisions) Regulations, 2020",
+      "filename": "Private Funds (Savings and Transitional Provisions) Regulations, 2020.md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for funds, private funds under the Investment Funds framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Private Funds (Savings and Transitional Provisions) Regulations, 2020.pdf",
+      "path": "investment-funds/Private Funds (Savings and Transitional Provisions) Regulations, 2020.md"
+    },
+    {
+      "title": "Private Funds Act (2025 Revision) (LG12, S6)",
+      "filename": "Private Funds Act (2025 Revision) (LG12, S6).md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Act",
+      "topics": [
+        "Funds",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing funds, private funds in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Investment Funds.",
+      "pdf_url": "pdfs/Private Funds Act (2025 Revision) (LG12, S6).pdf",
+      "path": "investment-funds/Private Funds Act (2025 Revision) (LG12, S6).md"
+    },
+    {
+      "title": "Private Funds Regulations (2022 Revision)",
+      "filename": "Private Funds Regulations (2022 Revision).md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Private Funds"
+      ],
+      "regulated_entities": [
+        "Private Funds"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for funds, private funds under the Investment Funds framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Private Funds Regulations (2022 Revision).pdf",
+      "path": "investment-funds/Private Funds Regulations (2022 Revision).md"
+    },
+    {
+      "title": "Private Trust Companies (Amendment) Regulations, 2024",
+      "filename": "Private Trust Companies (Amendment) Regulations, 2024.md",
+      "category": "companies-corporate",
+      "category_name": "Companies & Corporate",
+      "icon": "🏢",
+      "type": "Regulation",
+      "topics": [
+        "Corporate"
+      ],
+      "regulated_entities": [
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to corporate. Part of the Companies & Corporate regulatory framework.",
+      "pdf_url": "pdfs/Private Trust Companies (Amendment) Regulations, 2024.pdf",
+      "path": "companies-corporate/Private Trust Companies (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Private Trust Companies Regulations (2020 Revision)",
+      "filename": "Private Trust Companies Regulations (2020 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Regulation",
+      "topics": [
+        "General"
+      ],
+      "regulated_entities": [
+        "Trust Companies"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for general under the Other Regulatory framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Private Trust Companies Regulations (2020 Revision).pdf",
+      "path": "other-regulatory/Private Trust Companies Regulations (2020 Revision).md"
+    },
+    {
+      "title": "Proceeds of Crime (Amendment) Act 2023, Commencement (Amendment) (Order) 2024",
+      "filename": "Proceeds of Crime (Amendment) Act 2023, Commencement (Amendment) (Order) 2024.md",
+      "category": "aml-financial-crime",
+      "category_name": "AML & Financial Crime",
+      "icon": "🔒",
+      "type": "Order",
+      "topics": [
+        "Financial Crime",
+        "Reporting",
+        "STR"
+      ],
+      "regulated_entities": [
+        "All Regulated Entities"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related AML & Financial Crime legislation.",
+      "pdf_url": "pdfs/Proceeds of Crime (Amendment) Act 2023, Commencement (Amendment) (Order) 2024.pdf",
+      "path": "aml-financial-crime/Proceeds of Crime (Amendment) Act 2023, Commencement (Amendment) (Order) 2024.md"
+    },
+    {
+      "title": "Proceeds of Crime (Disclosure) Order, 2010",
+      "filename": "Proceeds of Crime (Disclosure) Order, 2010.md",
+      "category": "aml-financial-crime",
+      "category_name": "AML & Financial Crime",
+      "icon": "🔒",
+      "type": "Order",
+      "topics": [
+        "Financial Crime",
+        "Reporting",
+        "STR"
+      ],
+      "regulated_entities": [
+        "All Regulated Entities"
+      ],
+      "obligation_type": [
+        "Reporting",
+        "Commencement"
+      ],
+      "summary": "Executive order under the AML & Financial Crime regulatory framework.",
+      "pdf_url": "pdfs/Proceeds of Crime (Disclosure) Order, 2010.pdf",
+      "path": "aml-financial-crime/Proceeds of Crime (Disclosure) Order, 2010.md"
+    },
+    {
+      "title": "Proceeds of Crime Act (2024 Revision)",
+      "filename": "Proceeds of Crime Act (2024 Revision).md",
+      "category": "aml-financial-crime",
+      "category_name": "AML & Financial Crime",
+      "icon": "🔒",
+      "type": "Act",
+      "topics": [
+        "Financial Crime",
+        "Reporting",
+        "STR"
+      ],
+      "regulated_entities": [
+        "All Regulated Entities"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing financial crime, reporting, str in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under AML & Financial Crime.",
+      "pdf_url": "pdfs/Proceeds of Crime Act (2024 Revision).pdf",
+      "path": "aml-financial-crime/Proceeds of Crime Act (2024 Revision).md"
+    },
+    {
+      "title": "Proliferation Financing (Prohibition) Act (2017 Revision)",
+      "filename": "Proliferation Financing (Prohibition) Act (2017 Revision).md",
+      "category": "aml-financial-crime",
+      "category_name": "AML & Financial Crime",
+      "icon": "🔒",
+      "type": "Act",
+      "topics": [
+        "PF",
+        "Sanctions"
+      ],
+      "regulated_entities": [
+        "All Regulated Entities"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing pf, sanctions in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under AML & Financial Crime.",
+      "pdf_url": "pdfs/Proliferation Financing (Prohibition) Act (2017 Revision).pdf",
+      "path": "aml-financial-crime/Proliferation Financing (Prohibition) Act (2017 Revision).md"
+    },
+    {
+      "title": "Public Authorities Act (2020 Revision)",
+      "filename": "Public Authorities Act (2020 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "Public Finance"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing public finance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Public Authorities Act (2020 Revision).pdf",
+      "path": "other-regulatory/Public Authorities Act (2020 Revision).md"
+    },
+    {
+      "title": "Public Management and Finance Act (2020 Revision)",
+      "filename": "Public Management and Finance Act (2020 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "Public Finance"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing public finance in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Public Management and Finance Act (2020 Revision).pdf",
+      "path": "other-regulatory/Public Management and Finance Act (2020 Revision).md"
+    },
+    {
+      "title": "Retail Mutual Funds (Japan) Regulations (2023 Revision)",
+      "filename": "Retail Mutual Funds (Japan) Regulations (2023 Revision).md",
+      "category": "investment-funds",
+      "category_name": "Investment Funds",
+      "icon": "💰",
+      "type": "Regulation",
+      "topics": [
+        "Funds",
+        "Mutual Funds"
+      ],
+      "regulated_entities": [
+        "Mutual Funds"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for funds, mutual funds under the Investment Funds framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Retail Mutual Funds (Japan) Regulations (2023 Revision).pdf",
+      "path": "investment-funds/Retail Mutual Funds (Japan) Regulations (2023 Revision).md"
+    },
+    {
+      "title": "Securities Investment Business (Amendment and Validation) Act, 2024 (Commencement) Order, 2024",
+      "filename": "Securities Investment Business (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Order",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Securities & Investment legislation.",
+      "pdf_url": "pdfs/Securities Investment Business (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.pdf",
+      "path": "securities-investment/Securities Investment Business (Amendment and Validation) Act, 2024 (Commencement) Order, 2024.md"
+    },
+    {
+      "title": "Securities Investment Business (Amendment and Validation) Act, 2024",
+      "filename": "Securities Investment Business (Amendment and Validation) Act, 2024.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Act",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing securities in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Securities & Investment.",
+      "pdf_url": "pdfs/Securities Investment Business (Amendment and Validation) Act, 2024.pdf",
+      "path": "securities-investment/Securities Investment Business (Amendment and Validation) Act, 2024.md"
+    },
+    {
+      "title": "Securities Investment Business (Amendment of Schedule 2A and Repeal of Schedule 4A) Order, 2020",
+      "filename": "Securities Investment Business (Amendment of Schedule 2A and Repeal of Schedule 4A) Order, 2020.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Order",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Executive order under the Securities & Investment regulatory framework.",
+      "pdf_url": "pdfs/Securities Investment Business (Amendment of Schedule 2A and Repeal of Schedule 4A) Order, 2020.pdf",
+      "path": "securities-investment/Securities Investment Business (Amendment of Schedule 2A and Repeal of Schedule 4A) Order, 2020.md"
+    },
+    {
+      "title": "Securities Investment Business (Amendment) (No.2) Act, 2020",
+      "filename": "Securities Investment Business (Amendment) (No.2) Act, 2020.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Act",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing securities in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Securities & Investment.",
+      "pdf_url": "pdfs/Securities Investment Business (Amendment) (No.2) Act, 2020.pdf",
+      "path": "securities-investment/Securities Investment Business (Amendment) (No.2) Act, 2020.md"
+    },
+    {
+      "title": "Securities Investment Business (Amendment) Act 2023",
+      "filename": "Securities Investment Business (Amendment) Act 2023.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Act",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing securities in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Securities & Investment.",
+      "pdf_url": "pdfs/Securities Investment Business (Amendment) Act 2023.pdf",
+      "path": "securities-investment/Securities Investment Business (Amendment) Act 2023.md"
+    },
+    {
+      "title": "Securities Investment Business (Amendment) Act, (2020)",
+      "filename": "Securities Investment Business (Amendment) Act, (2020).md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Act",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing securities in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Securities & Investment.",
+      "pdf_url": "pdfs/Securities Investment Business (Amendment) Act, (2020).pdf",
+      "path": "securities-investment/Securities Investment Business (Amendment) Act, (2020).md"
+    },
+    {
+      "title": "Securities Investment Business (Amendment) Act, 2020 (Commencement) Order, 2020",
+      "filename": "Securities Investment Business (Amendment) Act, 2020 (Commencement) Order, 2020.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Order",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Securities & Investment legislation.",
+      "pdf_url": "pdfs/Securities Investment Business (Amendment) Act, 2020 (Commencement) Order, 2020.pdf",
+      "path": "securities-investment/Securities Investment Business (Amendment) Act, 2020 (Commencement) Order, 2020.md"
+    },
+    {
+      "title": "Securities Investment Business (Conduct of Business) (Amendment) Regulations, 2020",
+      "filename": "Securities Investment Business (Conduct of Business) (Amendment) Regulations, 2020.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Regulation",
+      "topics": [
+        "Securities",
+        "Conduct"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Conduct of Business"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to securities, conduct. Part of the Securities & Investment regulatory framework.",
+      "pdf_url": "pdfs/Securities Investment Business (Conduct of Business) (Amendment) Regulations, 2020.pdf",
+      "path": "securities-investment/Securities Investment Business (Conduct of Business) (Amendment) Regulations, 2020.md"
+    },
+    {
+      "title": "Securities Investment Business (Conduct of Business) Regulations 2003",
+      "filename": "Securities Investment Business (Conduct of Business) Regulations 2003.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Regulation",
+      "topics": [
+        "Securities",
+        "Conduct"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Conduct of Business"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for securities, conduct under the Securities & Investment framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Securities Investment Business (Conduct of Business) Regulations 2003.pdf",
+      "path": "securities-investment/Securities Investment Business (Conduct of Business) Regulations 2003.md"
+    },
+    {
+      "title": "Securities Investment Business (EU Connected Fund (Alternative Investment Fund Managers Directive))",
+      "filename": "Securities Investment Business (EU Connected Fund (Alternative Investment Fund Managers Directive)).md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Act",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing securities in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Securities & Investment.",
+      "pdf_url": "pdfs/Securities Investment Business (EU Connected Fund (Alternative Investment Fund Managers Directive)).pdf",
+      "path": "securities-investment/Securities Investment Business (EU Connected Fund (Alternative Investment Fund Managers Directive)).md"
+    },
+    {
+      "title": "Securities Investment Business (Financial Requirements and Standards) Regulations, 2003",
+      "filename": "Securities Investment Business (Financial Requirements and Standards) Regulations, 2003.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Regulation",
+      "topics": [
+        "Securities",
+        "Financial Requirements"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Financial Requirements"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for securities, financial requirements under the Securities & Investment framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Securities Investment Business (Financial Requirements and Standards) Regulations, 2003.pdf",
+      "path": "securities-investment/Securities Investment Business (Financial Requirements and Standards) Regulations, 2003.md"
+    },
+    {
+      "title": "Securities Investment Business (Licence Applications and Fees) Regulations, 2003",
+      "filename": "Securities Investment Business (Licence Applications and Fees) Regulations, 2003.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Regulation",
+      "topics": [
+        "Securities",
+        "Licensing"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Fees & Applications",
+        "Licensing"
+      ],
+      "summary": "Sets out the fees and charges applicable to securities, licensing under the Securities & Investment framework.",
+      "pdf_url": "pdfs/Securities Investment Business (Licence Applications and Fees) Regulations, 2003.pdf",
+      "path": "securities-investment/Securities Investment Business (Licence Applications and Fees) Regulations, 2003.md"
+    },
+    {
+      "title": "Securities Investment Business (License Applications and Fees) (Amendment) Regulations, 2024",
+      "filename": "Securities Investment Business (License Applications and Fees) (Amendment) Regulations, 2024.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Regulation",
+      "topics": [
+        "Securities",
+        "Licensing"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Fees & Applications",
+        "Licensing"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to securities, licensing. Part of the Securities & Investment regulatory framework.",
+      "pdf_url": "pdfs/Securities Investment Business (License Applications and Fees) (Amendment) Regulations, 2024.pdf",
+      "path": "securities-investment/Securities Investment Business (License Applications and Fees) (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Securities Investment Business (Registration and Deregistration) (Amendment) Regulations, 2024",
+      "filename": "Securities Investment Business (Registration and Deregistration) (Amendment) Regulations, 2024.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Regulation",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Licensing"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to securities. Part of the Securities & Investment regulatory framework.",
+      "pdf_url": "pdfs/Securities Investment Business (Registration and Deregistration) (Amendment) Regulations, 2024.pdf",
+      "path": "securities-investment/Securities Investment Business (Registration and Deregistration) (Amendment) Regulations, 2024.md"
+    },
+    {
+      "title": "Securities Investment Business (Registration and Deregistration) Regulations, 2019",
+      "filename": "Securities Investment Business (Registration and Deregistration) Regulations, 2019.md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Regulation",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Licensing"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for securities under the Securities & Investment framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Securities Investment Business (Registration and Deregistration) Regulations, 2019.pdf",
+      "path": "securities-investment/Securities Investment Business (Registration and Deregistration) Regulations, 2019.md"
+    },
+    {
+      "title": "Securities Investment Business Act (2020 Revision)",
+      "filename": "Securities Investment Business Act (2020 Revision).md",
+      "category": "securities-investment",
+      "category_name": "Securities & Investment",
+      "icon": "📈",
+      "type": "Act",
+      "topics": [
+        "Securities"
+      ],
+      "regulated_entities": [
+        "Securities Firms"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing securities in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Securities & Investment.",
+      "pdf_url": "pdfs/Securities Investment Business Act (2020 Revision).pdf",
+      "path": "securities-investment/Securities Investment Business Act (2020 Revision).md"
+    },
+    {
+      "title": "Special Economic Zones (Cayman Enterprise City) Order, 2024",
+      "filename": "Special Economic Zones (Cayman Enterprise City) Order, 2024.md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Order",
+      "topics": [
+        "Special Economic Zones"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Executive order under the Other Regulatory regulatory framework.",
+      "pdf_url": "pdfs/Special Economic Zones (Cayman Enterprise City) Order, 2024.pdf",
+      "path": "other-regulatory/Special Economic Zones (Cayman Enterprise City) Order, 2024.md"
+    },
+    {
+      "title": "Special Economic Zones Act (2023 Revision)",
+      "filename": "Special Economic Zones Act (2023 Revision).md",
+      "category": "other-regulatory",
+      "category_name": "Other Regulatory",
+      "icon": "📋",
+      "type": "Act",
+      "topics": [
+        "Special Economic Zones"
+      ],
+      "regulated_entities": [
+        "General"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing special economic zones in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Other Regulatory.",
+      "pdf_url": "pdfs/Special Economic Zones Act (2023 Revision).pdf",
+      "path": "other-regulatory/Special Economic Zones Act (2023 Revision).md"
+    },
+    {
+      "title": "Terrorism Act (2018 Revision)",
+      "filename": "Terrorism Act (2018 Revision).md",
+      "category": "aml-financial-crime",
+      "category_name": "AML & Financial Crime",
+      "icon": "🔒",
+      "type": "Act",
+      "topics": [
+        "CFT",
+        "Sanctions"
+      ],
+      "regulated_entities": [
+        "All Regulated Entities"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing cft, sanctions in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under AML & Financial Crime.",
+      "pdf_url": "pdfs/Terrorism Act (2018 Revision).pdf",
+      "path": "aml-financial-crime/Terrorism Act (2018 Revision).md"
+    },
+    {
+      "title": "Virtual Asset (Service Providers) (Amendment) Act 2024",
+      "filename": "Virtual Asset (Service Providers) (Amendment) Act 2024.md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Act",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing virtual assets, vasp in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Virtual Assets.",
+      "pdf_url": "pdfs/Virtual Asset (Service Providers) (Amendment) Act 2024.pdf",
+      "path": "virtual-assets/Virtual Asset (Service Providers) (Amendment) Act 2024.md"
+    },
+    {
+      "title": "Virtual Asset (Service Providers) (Amendment) Regulations 2025",
+      "filename": "Virtual Asset (Service Providers) (Amendment) Regulations 2025.md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Regulation",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation amending existing requirements related to virtual assets, vasp. Part of the Virtual Assets regulatory framework.",
+      "pdf_url": "pdfs/Virtual Asset (Service Providers) (Amendment) Regulations 2025.pdf",
+      "path": "virtual-assets/Virtual Asset (Service Providers) (Amendment) Regulations 2025.md"
+    },
+    {
+      "title": "Virtual Asset (Service Providers) (Savings and Transitional) Regulations, 2021",
+      "filename": "Virtual Asset (Service Providers) (Savings and Transitional) Regulations, 2021.md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Regulation",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for virtual assets, vasp under the Virtual Assets framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Virtual Asset (Service Providers) (Savings and Transitional) Regulations, 2021.pdf",
+      "path": "virtual-assets/Virtual Asset (Service Providers) (Savings and Transitional) Regulations, 2021.md"
+    },
+    {
+      "title": "Virtual Asset (Service Providers) Act (2024 Revision)",
+      "filename": "Virtual Asset (Service Providers) Act (2024 Revision).md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Act",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "Primary Legislation"
+      ],
+      "summary": "Primary legislation governing virtual assets, vasp in the Cayman Islands. This act establishes the legal framework and key obligations for regulated entities under Virtual Assets.",
+      "pdf_url": "pdfs/Virtual Asset (Service Providers) Act (2024 Revision).pdf",
+      "path": "virtual-assets/Virtual Asset (Service Providers) Act (2024 Revision).md"
+    },
+    {
+      "title": "Virtual Asset (Service Providers) Act 2020 (Commencement Order) 2025",
+      "filename": "Virtual Asset (Service Providers) Act 2020 (Commencement Order) 2025.md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Order",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Virtual Assets legislation.",
+      "pdf_url": "pdfs/Virtual Asset (Service Providers) Act 2020 (Commencement Order) 2025.pdf",
+      "path": "virtual-assets/Virtual Asset (Service Providers) Act 2020 (Commencement Order) 2025.md"
+    },
+    {
+      "title": "Virtual Asset (Service Providers) Regulations, 2020",
+      "filename": "Virtual Asset (Service Providers) Regulations, 2020.md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Regulation",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "Subsidiary Regulation"
+      ],
+      "summary": "Subsidiary regulation setting out detailed requirements for virtual assets, vasp under the Virtual Assets framework in the Cayman Islands.",
+      "pdf_url": "pdfs/Virtual Asset (Service Providers) Regulations, 2020.pdf",
+      "path": "virtual-assets/Virtual Asset (Service Providers) Regulations, 2020.md"
+    },
+    {
+      "title": "Virtual Asset Service Providers (Amendment) Act 2024 (Commencement) Order 2025",
+      "filename": "Virtual Asset Service Providers (Amendment) Act 2024 (Commencement) Order 2025.md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Order",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Virtual Assets legislation.",
+      "pdf_url": "pdfs/Virtual Asset Service Providers (Amendment) Act 2024 (Commencement) Order 2025.pdf",
+      "path": "virtual-assets/Virtual Asset Service Providers (Amendment) Act 2024 (Commencement) Order 2025.md"
+    },
+    {
+      "title": "Virtual Asset Service Providers (Amendment) Bill, 2025",
+      "filename": "Virtual Asset Service Providers (Amendment) Bill, 2025.md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Bill",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "General"
+      ],
+      "summary": "Proposed legislation to amend the Virtual Assets regulatory framework. Subject to parliamentary approval.",
+      "pdf_url": "pdfs/Virtual Asset Service Providers (Amendment) Bill, 2025.pdf",
+      "path": "virtual-assets/Virtual Asset Service Providers (Amendment) Bill, 2025.md"
+    },
+    {
+      "title": "Virtual Assets (Services Providers) (Amendment) (No.2) Act 2023 (Commencement) Order 2024",
+      "filename": "Virtual Assets (Services Providers) (Amendment) (No.2) Act 2023 (Commencement) Order 2024.md",
+      "category": "virtual-assets",
+      "category_name": "Virtual Assets",
+      "icon": "💱",
+      "type": "Order",
+      "topics": [
+        "Virtual Assets",
+        "VASP"
+      ],
+      "regulated_entities": [
+        "VASPs"
+      ],
+      "obligation_type": [
+        "Commencement"
+      ],
+      "summary": "Commencement order bringing into force provisions of related Virtual Assets legislation.",
+      "pdf_url": "pdfs/Virtual Assets (Services Providers) (Amendment) (No.2) Act 2023 (Commencement) Order 2024.pdf",
+      "path": "virtual-assets/Virtual Assets (Services Providers) (Amendment) (No.2) Act 2023 (Commencement) Order 2024.md"
+    }
+  ]
+}
